@@ -1,0 +1,69 @@
+
+1000010103_os.png
+size: 982,893
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_bg
+  rotate: false
+  xy: 0, 222
+  size: 719, 671
+  orig: 719, 671
+  offset: 0, 0
+  index: -1
+lihui/da_bg_denglong15
+  rotate: false
+  xy: 721, 663
+  size: 185, 230
+  orig: 185, 230
+  offset: 0, 0
+  index: -1
+lihui/da_bg_denglong1_2
+  rotate: false
+  xy: 829, 302
+  size: 111, 112
+  orig: 111, 112
+  offset: 0, 0
+  index: -1
+lihui/da_bg_denglong1_310
+  rotate: false
+  xy: 721, 289
+  size: 106, 125
+  orig: 106, 125
+  offset: 0, 0
+  index: -1
+lihui/da_bg_denglong2-5
+  rotate: false
+  xy: 747, 0
+  size: 114, 287
+  orig: 114, 287
+  offset: 0, 0
+  index: -1
+lihui/da_bg_denglong3-15
+  rotate: false
+  xy: 863, 10
+  size: 105, 290
+  orig: 105, 290
+  offset: 0, 0
+  index: -1
+lihui/da_bg_denglong4-10
+  rotate: false
+  xy: 874, 462
+  size: 108, 199
+  orig: 108, 199
+  offset: 0, 0
+  index: -1
+lihui/da_bg_denglong55
+  rotate: false
+  xy: 721, 416
+  size: 151, 245
+  orig: 151, 245
+  offset: 0, 0
+  index: -1
+lihui/da_bg_denglong_xian10
+  rotate: false
+  xy: 0, 92
+  size: 745, 128
+  orig: 745, 128
+  offset: 0, 0
+  index: -1

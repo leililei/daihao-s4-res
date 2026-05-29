@@ -1,0 +1,132 @@
+
+305030103_os.png
+size: 579,335
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_bg
+  rotate: false
+  xy: 77, 77
+  size: 242, 256
+  orig: 242, 256
+  offset: 0, 0
+  index: -1
+lihui/da_bg_ditai
+  rotate: false
+  xy: 385, 6
+  size: 128, 70
+  orig: 128, 70
+  offset: 0, 0
+  index: -1
+lihui/da_bg_fire01
+  rotate: false
+  xy: 321, 124
+  size: 61, 209
+  orig: 61, 209
+  offset: 0, 0
+  index: -1
+lihui/da_bg_fire02
+  rotate: false
+  xy: 99, 2
+  size: 247, 73
+  orig: 247, 73
+  offset: 0, 0
+  index: -1
+lihui/da_bg_fire04
+  rotate: false
+  xy: 384, 144
+  size: 47, 189
+  orig: 47, 189
+  offset: 0, 0
+  index: -1
+lihui/da_bg_fire05
+  rotate: false
+  xy: 433, 155
+  size: 39, 178
+  orig: 39, 178
+  offset: 0, 0
+  index: -1
+lihui/da_bg_fire06
+  rotate: false
+  xy: 2, 41
+  size: 73, 292
+  orig: 73, 292
+  offset: 0, 0
+  index: -1
+lihui/da_bg_shi01
+  rotate: false
+  xy: 404, 84
+  size: 117, 58
+  orig: 117, 58
+  offset: 0, 0
+  index: -1
+lihui/da_bg_shi02
+  rotate: false
+  xy: 321, 78
+  size: 81, 44
+  orig: 81, 44
+  offset: 0, 0
+  index: -1
+lihui/da_bg_shi03
+  rotate: false
+  xy: 31, 9
+  size: 25, 30
+  orig: 25, 30
+  offset: 0, 0
+  index: -1
+lihui/da_bg_shi04
+  rotate: false
+  xy: 58, 14
+  size: 39, 25
+  orig: 39, 25
+  offset: 0, 0
+  index: -1
+lihui/da_bg_shi05
+  rotate: false
+  xy: 474, 203
+  size: 82, 130
+  orig: 82, 130
+  offset: 0, 0
+  index: -1
+lihui/da_bg_shi06
+  rotate: false
+  xy: 2, 2
+  size: 27, 37
+  orig: 27, 37
+  offset: 0, 0
+  index: -1
+lihui/da_bg_shi07
+  rotate: false
+  xy: 523, 112
+  size: 42, 89
+  orig: 42, 89
+  offset: 0, 0
+  index: -1
+lihui/da_bg_shi08
+  rotate: false
+  xy: 523, 85
+  size: 31, 25
+  orig: 31, 25
+  offset: 0, 0
+  index: -1
+lihui/da_bg_shi09
+  rotate: false
+  xy: 348, 4
+  size: 35, 72
+  orig: 35, 72
+  offset: 0, 0
+  index: -1
+lihui/da_bg_shi10
+  rotate: false
+  xy: 474, 146
+  size: 37, 55
+  orig: 37, 55
+  offset: 0, 0
+  index: -1
+lihui/da_bg_shi11
+  rotate: false
+  xy: 515, 13
+  size: 62, 69
+  orig: 62, 69
+  offset: 0, 0
+  index: -1

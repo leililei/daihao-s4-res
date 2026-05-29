@@ -1,0 +1,89 @@
+
+705040103_os.png
+size: 946,821
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_xh_0
+  rotate: false
+  xy: 0, 404
+  size: 158, 298
+  orig: 158, 298
+  offset: 0, 0
+  index: -1
+lihui/da_xh_1
+  rotate: false
+  xy: 160, 312
+  size: 681, 213
+  orig: 681, 213
+  offset: 0, 0
+  index: -1
+lihui/da_xh_2
+  rotate: false
+  xy: 400, 588
+  size: 213, 233
+  orig: 213, 233
+  offset: 0, 0
+  index: -1
+lihui/da_xh_3_1
+  rotate: false
+  xy: 0, 808
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+lihui/da_xh_3_2
+  rotate: false
+  xy: 15, 799
+  size: 17, 22
+  orig: 17, 22
+  offset: 0, 0
+  index: -1
+lihui/da_xh_3_3
+  rotate: false
+  xy: 306, 668
+  size: 92, 153
+  orig: 92, 153
+  offset: 0, 0
+  index: -1
+lihui/da_xh_73
+  rotate: false
+  xy: 34, 704
+  size: 270, 117
+  orig: 270, 117
+  offset: 0, 0
+  index: -1
+lihui/da_xh_74
+  rotate: false
+  xy: 615, 527
+  size: 331, 294
+  orig: 331, 294
+  offset: 0, 0
+  index: -1
+lihui/da_xh_76
+  rotate: false
+  xy: 0, 0
+  size: 793, 310
+  orig: 793, 310
+  offset: 0, 0
+  index: -1
+
+705040103_os2.png
+size: 958,566
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_xh_75
+  rotate: false
+  xy: 512, 251
+  size: 446, 315
+  orig: 446, 315
+  offset: 0, 0
+  index: -1
+lihui/da_xh_77
+  rotate: false
+  xy: 0, 0
+  size: 510, 566
+  orig: 510, 566
+  offset: 0, 0
+  index: -1

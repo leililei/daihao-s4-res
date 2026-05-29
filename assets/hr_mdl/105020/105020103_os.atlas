@@ -1,0 +1,300 @@
+
+105020103_os.png
+size: 989,993
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_bg
+  rotate: false
+  xy: 0, 443
+  size: 486, 550
+  orig: 486, 550
+  offset: 0, 0
+  index: -1
+lihui/da_dyy
+  rotate: false
+  xy: 643, 16
+  size: 127, 35
+  orig: 127, 35
+  offset: 0, 0
+  index: -1
+lihui/da_light
+  rotate: false
+  xy: 488, 764
+  size: 261, 229
+  orig: 261, 229
+  offset: 0, 0
+  index: -1
+lihui/da_long_00
+  rotate: false
+  xy: 755, 245
+  size: 149, 73
+  orig: 149, 73
+  offset: 0, 0
+  index: -1
+lihui/da_long_001
+  rotate: false
+  xy: 772, 0
+  size: 49, 46
+  orig: 49, 46
+  offset: 0, 0
+  index: -1
+lihui/da_long_002
+  rotate: false
+  xy: 204, 6
+  size: 27, 38
+  orig: 27, 38
+  offset: 0, 0
+  index: -1
+lihui/da_long_004
+  rotate: false
+  xy: 819, 589
+  size: 40, 31
+  orig: 40, 31
+  offset: 0, 0
+  index: -1
+lihui/da_long_005
+  rotate: false
+  xy: 891, 57
+  size: 41, 47
+  orig: 41, 47
+  offset: 0, 0
+  index: -1
+lihui/da_long_006
+  rotate: false
+  xy: 879, 500
+  size: 52, 116
+  orig: 52, 116
+  offset: 0, 0
+  index: -1
+lihui/da_long_008
+  rotate: false
+  xy: 501, 211
+  size: 129, 293
+  orig: 129, 293
+  offset: 0, 0
+  index: -1
+lihui/da_long_009
+  rotate: false
+  xy: 488, 506
+  size: 170, 256
+  orig: 170, 256
+  offset: 0, 0
+  index: -1
+lihui/da_long_010
+  rotate: false
+  xy: 332, 87
+  size: 87, 354
+  orig: 87, 354
+  offset: 0, 0
+  index: -1
+lihui/da_long_011
+  rotate: false
+  xy: 892, 106
+  size: 53, 137
+  orig: 53, 137
+  offset: 0, 0
+  index: -1
+lihui/da_long_012
+  rotate: false
+  xy: 632, 179
+  size: 51, 306
+  orig: 51, 306
+  offset: 0, 0
+  index: -1
+lihui/da_long_013
+  rotate: false
+  xy: 912, 351
+  size: 31, 147
+  orig: 31, 147
+  offset: 0, 0
+  index: -1
+lihui/da_long_014
+  rotate: false
+  xy: 823, 15
+  size: 26, 31
+  orig: 26, 31
+  offset: 0, 0
+  index: -1
+lihui/da_long_015
+  rotate: false
+  xy: 884, 771
+  size: 97, 222
+  orig: 97, 222
+  offset: 0, 0
+  index: -1
+lihui/da_long_016
+  rotate: false
+  xy: 873, 618
+  size: 100, 151
+  orig: 100, 151
+  offset: 0, 0
+  index: -1
+lihui/da_long_017
+  rotate: false
+  xy: 742, 577
+  size: 75, 185
+  orig: 75, 185
+  offset: 0, 0
+  index: -1
+lihui/da_long_018
+  rotate: false
+  xy: 660, 487
+  size: 80, 275
+  orig: 80, 275
+  offset: 0, 0
+  index: -1
+lihui/da_long_019
+  rotate: false
+  xy: 578, 3
+  size: 63, 133
+  orig: 63, 133
+  offset: 0, 0
+  index: -1
+lihui/da_long_020
+  rotate: false
+  xy: 685, 257
+  size: 68, 228
+  orig: 68, 228
+  offset: 0, 0
+  index: -1
+lihui/da_long_021
+  rotate: false
+  xy: 422, 4
+  size: 76, 125
+  orig: 76, 125
+  offset: 0, 0
+  index: -1
+lihui/da_long_022
+  rotate: false
+  xy: 846, 337
+  size: 64, 158
+  orig: 64, 158
+  offset: 0, 0
+  index: -1
+lihui/da_long_023
+  rotate: false
+  xy: 110, 0
+  size: 92, 44
+  orig: 92, 44
+  offset: 0, 0
+  index: -1
+lihui/da_long_024
+  rotate: false
+  xy: 933, 506
+  size: 56, 110
+  orig: 56, 110
+  offset: 0, 0
+  index: -1
+lihui/da_long_025
+  rotate: false
+  xy: 0, 0
+  size: 108, 44
+  orig: 108, 44
+  offset: 0, 0
+  index: -1
+lihui/da_long_026
+  rotate: false
+  xy: 0, 121
+  size: 200, 320
+  orig: 200, 320
+  offset: 0, 0
+  index: -1
+lihui/da_long_027
+  rotate: false
+  xy: 202, 101
+  size: 128, 340
+  orig: 128, 340
+  offset: 0, 0
+  index: -1
+lihui/da_long_028
+  rotate: false
+  xy: 819, 622
+  size: 52, 154
+  orig: 52, 154
+  offset: 0, 0
+  index: -1
+lihui/da_long_029
+  rotate: false
+  xy: 685, 112
+  size: 205, 131
+  orig: 205, 131
+  offset: 0, 0
+  index: -1
+lihui/da_long_030
+  rotate: false
+  xy: 421, 131
+  size: 78, 310
+  orig: 78, 310
+  offset: 0, 0
+  index: -1
+lihui/da_long_031
+  rotate: false
+  xy: 751, 778
+  size: 131, 215
+  orig: 131, 215
+  offset: 0, 0
+  index: -1
+lihui/da_long_032
+  rotate: false
+  xy: 272, 18
+  size: 148, 67
+  orig: 148, 67
+  offset: 0, 0
+  index: -1
+lihui/da_long_033
+  rotate: false
+  xy: 0, 46
+  size: 166, 73
+  orig: 166, 73
+  offset: 0, 0
+  index: -1
+lihui/da_long_034
+  rotate: false
+  xy: 755, 320
+  size: 89, 175
+  orig: 89, 175
+  offset: 0, 0
+  index: -1
+lihui/da_long_035
+  rotate: false
+  xy: 168, 46
+  size: 102, 53
+  orig: 102, 53
+  offset: 0, 0
+  index: -1
+lihui/da_long_036
+  rotate: false
+  xy: 742, 497
+  size: 135, 78
+  orig: 135, 78
+  offset: 0, 0
+  index: -1
+lihui/da_long_037
+  rotate: false
+  xy: 501, 138
+  size: 112, 71
+  orig: 112, 71
+  offset: 0, 0
+  index: -1
+lihui/da_long_038
+  rotate: false
+  xy: 779, 48
+  size: 110, 62
+  orig: 110, 62
+  offset: 0, 0
+  index: -1
+lihui/da_long_039
+  rotate: false
+  xy: 643, 53
+  size: 134, 57
+  orig: 134, 57
+  offset: 0, 0
+  index: -1
+lihui/da_long_040
+  rotate: false
+  xy: 500, 8
+  size: 76, 121
+  orig: 76, 121
+  offset: 0, 0
+  index: -1

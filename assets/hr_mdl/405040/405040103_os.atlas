@@ -1,0 +1,69 @@
+
+405040103_os.png
+size: 820,820
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_lihui_changjing_a
+  rotate: false
+  xy: 525, 363
+  size: 195, 147
+  orig: 195, 147
+  offset: 0, 0
+  index: -1
+lihui/da_lihui_changjing_b
+  rotate: false
+  xy: 486, 58
+  size: 128, 180
+  orig: 128, 180
+  offset: 0, 0
+  index: -1
+lihui/da_lihui_changjing_c
+  rotate: false
+  xy: 486, 240
+  size: 301, 121
+  orig: 301, 121
+  offset: 0, 0
+  index: -1
+lihui/da_lihui_changjing_d
+  rotate: false
+  xy: 2, 366
+  size: 521, 452
+  orig: 521, 452
+  offset: 0, 0
+  index: -1
+lihui/da_lihui_changjing_e
+  rotate: false
+  xy: 616, 88
+  size: 125, 150
+  orig: 125, 150
+  offset: 0, 0
+  index: -1
+lihui/da_lihui_changjing_f
+  rotate: false
+  xy: 317, 113
+  size: 167, 251
+  orig: 167, 251
+  offset: 0, 0
+  index: -1
+lihui/da_lihui_changjing_g
+  rotate: false
+  xy: 317, 25
+  size: 151, 86
+  orig: 151, 86
+  offset: 0, 0
+  index: -1
+lihui/da_lihui_changjing_h
+  rotate: false
+  xy: 525, 512
+  size: 229, 306
+  orig: 229, 306
+  offset: 0, 0
+  index: -1
+lihui/da_lihui_changjing_i
+  rotate: false
+  xy: 2, 2
+  size: 313, 362
+  orig: 313, 362
+  offset: 0, 0
+  index: -1

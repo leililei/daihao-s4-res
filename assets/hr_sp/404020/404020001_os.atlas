@@ -1,0 +1,279 @@
+
+404020001_os.png
+size: 616,526
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+moxing/da_bozi_a
+  rotate: false
+  xy: 432, 132
+  size: 54, 73
+  orig: 54, 73
+  offset: 0, 0
+  index: -1
+moxing/da_chibang_a
+  rotate: false
+  xy: 0, 250
+  size: 356, 276
+  orig: 356, 276
+  offset: 0, 0
+  index: -1
+moxing/da_houbi_dabia
+  rotate: false
+  xy: 488, 125
+  size: 50, 80
+  orig: 50, 80
+  offset: 0, 0
+  index: -1
+moxing/da_houbi_dabib
+  rotate: false
+  xy: 320, 2
+  size: 68, 49
+  orig: 68, 49
+  offset: 0, 0
+  index: -1
+moxing/da_houbi_dabic
+  rotate: false
+  xy: 389, 67
+  size: 50, 60
+  orig: 50, 60
+  offset: 0, 0
+  index: -1
+moxing/da_houtui_datuia
+  rotate: false
+  xy: 564, 344
+  size: 49, 83
+  orig: 49, 83
+  offset: 0, 0
+  index: -1
+moxing/da_houtui_datuib
+  rotate: false
+  xy: 390, 16
+  size: 41, 49
+  orig: 41, 49
+  offset: 0, 0
+  index: -1
+moxing/da_houtui_datuic
+  rotate: false
+  xy: 345, 97
+  size: 42, 31
+  orig: 42, 31
+  offset: 0, 0
+  index: -1
+moxing/da_piaodai_a
+  rotate: false
+  xy: 173, 52
+  size: 125, 39
+  orig: 125, 39
+  offset: 0, 0
+  index: -1
+moxing/da_piaodai_b
+  rotate: false
+  xy: 389, 129
+  size: 41, 115
+  orig: 41, 115
+  offset: 0, 0
+  index: -1
+moxing/da_piaodai_c
+  rotate: false
+  xy: 340, 130
+  size: 47, 114
+  orig: 47, 114
+  offset: 0, 0
+  index: -1
+moxing/da_piaodai_d
+  rotate: false
+  xy: 358, 423
+  size: 163, 103
+  orig: 163, 103
+  offset: 0, 0
+  index: -1
+moxing/da_qianbi_dabia
+  rotate: false
+  xy: 438, 264
+  size: 90, 57
+  orig: 90, 57
+  offset: 0, 0
+  index: -1
+moxing/da_qianbi_dabib
+  rotate: false
+  xy: 565, 267
+  size: 49, 75
+  orig: 49, 75
+  offset: 0, 0
+  index: -1
+moxing/da_qianbi_dabic
+  rotate: false
+  xy: 441, 66
+  size: 45, 64
+  orig: 45, 64
+  offset: 0, 0
+  index: -1
+moxing/da_qiantui_datuia
+  rotate: false
+  xy: 438, 207
+  size: 90, 55
+  orig: 90, 55
+  offset: 0, 0
+  index: -1
+moxing/da_qiantui_datuib
+  rotate: false
+  xy: 300, 53
+  size: 55, 39
+  orig: 55, 39
+  offset: 0, 0
+  index: -1
+moxing/da_qiantui_datuic
+  rotate: false
+  xy: 547, 12
+  size: 34, 31
+  orig: 34, 31
+  offset: 0, 0
+  index: -1
+moxing/da_shenti_kua
+  rotate: false
+  xy: 482, 10
+  size: 63, 47
+  orig: 63, 47
+  offset: 0, 0
+  index: -1
+moxing/da_tou_lian_a
+  rotate: false
+  xy: 438, 323
+  size: 81, 98
+  orig: 81, 98
+  offset: 0, 0
+  index: -1
+moxing/da_tou_lian_era
+  rotate: false
+  xy: 547, 45
+  size: 56, 28
+  orig: 56, 28
+  offset: 0, 0
+  index: -1
+moxing/da_tou_lian_erb
+  rotate: false
+  xy: 289, 94
+  size: 54, 29
+  orig: 54, 29
+  offset: 0, 0
+  index: -1
+moxing/da_tou_lian_faa
+  rotate: false
+  xy: 289, 125
+  size: 49, 123
+  orig: 49, 123
+  offset: 0, 0
+  index: -1
+moxing/da_tou_lian_fab
+  rotate: false
+  xy: 173, 0
+  size: 51, 50
+  orig: 51, 50
+  offset: 0, 0
+  index: -1
+moxing/da_tou_lian_fac
+  rotate: false
+  xy: 582, 140
+  size: 31, 67
+  orig: 31, 67
+  offset: 0, 0
+  index: -1
+moxing/da_tou_lian_fad
+  rotate: false
+  xy: 556, 209
+  size: 60, 44
+  orig: 60, 44
+  offset: 0, 0
+  index: -1
+moxing/da_tou_lian_fae
+  rotate: false
+  xy: 530, 255
+  size: 33, 80
+  orig: 33, 80
+  offset: 0, 0
+  index: -1
+moxing/da_tou_lian_faf
+  rotate: false
+  xy: 521, 337
+  size: 41, 84
+  orig: 41, 84
+  offset: 0, 0
+  index: -1
+moxing/da_tou_lian_fag
+  rotate: false
+  xy: 540, 129
+  size: 40, 76
+  orig: 40, 76
+  offset: 0, 0
+  index: -1
+moxing/da_tou_lian_fah
+  rotate: false
+  xy: 0, 93
+  size: 287, 155
+  orig: 287, 155
+  offset: 0, 0
+  index: -1
+moxing/da_tou_lian_jiaoa
+  rotate: false
+  xy: 358, 246
+  size: 78, 175
+  orig: 78, 175
+  offset: 0, 0
+  index: -1
+moxing/da_tou_lian_jiaob
+  rotate: false
+  xy: 0, 12
+  size: 171, 79
+  orig: 171, 79
+  offset: 0, 0
+  index: -1
+moxing/da_xiong_a
+  rotate: false
+  xy: 523, 429
+  size: 92, 97
+  orig: 92, 97
+  offset: 0, 0
+  index: -1
+moxing/da_yaodai_a
+  rotate: false
+  xy: 433, 28
+  size: 47, 36
+  orig: 47, 36
+  offset: 0, 0
+  index: -1
+moxing/da_yaodai_b
+  rotate: false
+  xy: 536, 75
+  size: 67, 48
+  orig: 67, 48
+  offset: 0, 0
+  index: -1
+moxing/da_yaodai_c
+  rotate: false
+  xy: 488, 59
+  size: 46, 64
+  orig: 46, 64
+  offset: 0, 0
+  index: -1
+moxing/da_yaodai_d
+  rotate: false
+  xy: 530, 207
+  size: 24, 46
+  orig: 24, 46
+  offset: 0, 0
+  index: -1
+moxing/da_yaodai_e
+  rotate: false
+  xy: 357, 63
+  size: 26, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1
+moxing/touying
+  rotate: false
+  xy: 226, 2
+  size: 92, 48
+  orig: 92, 48
+  offset: 0, 0
+  index: -1

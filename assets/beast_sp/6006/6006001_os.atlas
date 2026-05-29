@@ -1,0 +1,13 @@
+
+6006001_os.png
+size: 16,16
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/tx_baidi
+  rotate: false
+  xy: 0, 0
+  size: 4, 4
+  orig: 4, 4
+  offset: 0, 0
+  index: -1

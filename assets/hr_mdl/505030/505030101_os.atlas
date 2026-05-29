@@ -1,0 +1,727 @@
+
+505030101_os.png
+size: 1009,976
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_zhende_0
+  rotate: false
+  xy: 584, 4
+  size: 12, 70
+  orig: 12, 70
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_1
+  rotate: false
+  xy: 842, 35
+  size: 40, 307
+  orig: 40, 307
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_10
+  rotate: false
+  xy: 479, 151
+  size: 34, 38
+  orig: 34, 38
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_100
+  rotate: false
+  xy: 67, 4
+  size: 95, 39
+  orig: 95, 39
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_101
+  rotate: false
+  xy: 759, 426
+  size: 60, 148
+  orig: 60, 148
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_102
+  rotate: false
+  xy: 847, 356
+  size: 59, 93
+  orig: 59, 93
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_103
+  rotate: false
+  xy: 525, 742
+  size: 20, 62
+  orig: 20, 62
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_104
+  rotate: false
+  xy: 949, 53
+  size: 37, 71
+  orig: 37, 71
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_105
+  rotate: false
+  xy: 790, 619
+  size: 63, 137
+  orig: 63, 137
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_11
+  rotate: false
+  xy: 519, 76
+  size: 90, 66
+  orig: 90, 66
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_12
+  rotate: false
+  xy: 884, 165
+  size: 103, 65
+  orig: 103, 65
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_13
+  rotate: false
+  xy: 476, 8
+  size: 37, 55
+  orig: 37, 55
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_14
+  rotate: false
+  xy: 357, 313
+  size: 170, 32
+  orig: 170, 32
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_15
+  rotate: false
+  xy: 258, 172
+  size: 30, 59
+  orig: 30, 59
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_16
+  rotate: false
+  xy: 788, 2
+  size: 111, 31
+  orig: 111, 31
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_17
+  rotate: false
+  xy: 248, 4
+  size: 23, 15
+  orig: 23, 15
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_18
+  rotate: false
+  xy: 943, 356
+  size: 22, 34
+  orig: 22, 34
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_19
+  rotate: false
+  xy: 376, 6
+  size: 49, 80
+  orig: 49, 80
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_2
+  rotate: false
+  xy: 528, 144
+  size: 18, 134
+  orig: 18, 134
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_20
+  rotate: false
+  xy: 788, 55
+  size: 51, 12
+  orig: 51, 12
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_21
+  rotate: false
+  xy: 248, 21
+  size: 34, 17
+  orig: 34, 17
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_22
+  rotate: false
+  xy: 434, 397
+  size: 91, 40
+  orig: 91, 40
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_23
+  rotate: false
+  xy: 790, 580
+  size: 72, 37
+  orig: 72, 37
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_24
+  rotate: false
+  xy: 479, 191
+  size: 46, 19
+  orig: 46, 19
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_25
+  rotate: false
+  xy: 679, 123
+  size: 68, 17
+  orig: 68, 17
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_26
+  rotate: false
+  xy: 884, 59
+  size: 59, 26
+  orig: 59, 26
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_27
+  rotate: false
+  xy: 924, 602
+  size: 71, 32
+  orig: 71, 32
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_28
+  rotate: false
+  xy: 977, 800
+  size: 20, 63
+  orig: 20, 63
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_29
+  rotate: false
+  xy: 908, 361
+  size: 33, 88
+  orig: 33, 88
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_3
+  rotate: false
+  xy: 529, 280
+  size: 26, 65
+  orig: 26, 65
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_30
+  rotate: false
+  xy: 228, 233
+  size: 60, 28
+  orig: 60, 28
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_31
+  rotate: false
+  xy: 525, 806
+  size: 121, 39
+  orig: 121, 39
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_32
+  rotate: false
+  xy: 598, 18
+  size: 11, 56
+  orig: 11, 56
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_36
+  rotate: false
+  xy: 527, 423
+  size: 28, 19
+  orig: 28, 19
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_37
+  rotate: false
+  xy: 527, 402
+  size: 21, 19
+  orig: 21, 19
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_38
+  rotate: false
+  xy: 285, 4
+  size: 89, 82
+  orig: 89, 82
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_39
+  rotate: false
+  xy: 476, 65
+  size: 39, 21
+  orig: 39, 21
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_4
+  rotate: false
+  xy: 776, 318
+  size: 31, 24
+  orig: 31, 24
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_40
+  rotate: false
+  xy: 293, 439
+  size: 181, 181
+  orig: 181, 181
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_41
+  rotate: false
+  xy: 864, 580
+  size: 58, 44
+  orig: 58, 44
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_42
+  rotate: false
+  xy: 884, 232
+  size: 114, 64
+  orig: 114, 64
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_43
+  rotate: false
+  xy: 547, 749
+  size: 99, 55
+  orig: 99, 55
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_44
+  rotate: false
+  xy: 901, 14
+  size: 52, 37
+  orig: 52, 37
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_45
+  rotate: false
+  xy: 228, 847
+  size: 418, 127
+  orig: 418, 127
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_46
+  rotate: false
+  xy: 228, 622
+  size: 338, 118
+  orig: 338, 118
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_47
+  rotate: false
+  xy: 917, 758
+  size: 58, 89
+  orig: 58, 89
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_48
+  rotate: false
+  xy: 812, 71
+  size: 21, 47
+  orig: 21, 47
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_49
+  rotate: false
+  xy: 476, 444
+  size: 80, 176
+  orig: 80, 176
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_5
+  rotate: false
+  xy: 738, 8
+  size: 48, 56
+  orig: 48, 56
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_50
+  rotate: false
+  xy: 258, 40
+  size: 25, 91
+  orig: 25, 91
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_51
+  rotate: false
+  xy: 639, 416
+  size: 84, 158
+  orig: 84, 158
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_52
+  rotate: false
+  xy: 855, 626
+  size: 55, 130
+  orig: 55, 130
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_53
+  rotate: false
+  xy: 228, 742
+  size: 198, 103
+  orig: 198, 103
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_54
+  rotate: false
+  xy: 679, 235
+  size: 161, 81
+  orig: 161, 81
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_55
+  rotate: false
+  xy: 357, 155
+  size: 83, 83
+  orig: 83, 83
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_56
+  rotate: false
+  xy: 517, 3
+  size: 65, 71
+  orig: 65, 71
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_57
+  rotate: false
+  xy: 428, 745
+  size: 95, 100
+  orig: 95, 100
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_58
+  rotate: false
+  xy: 611, 123
+  size: 66, 190
+  orig: 66, 190
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_59
+  rotate: false
+  xy: 290, 151
+  size: 65, 110
+  orig: 65, 110
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_6
+  rotate: false
+  xy: 2, 233
+  size: 224, 741
+  orig: 224, 741
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_60
+  rotate: false
+  xy: 357, 347
+  size: 185, 48
+  orig: 185, 48
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_61
+  rotate: false
+  xy: 762, 69
+  size: 48, 49
+  orig: 48, 49
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_62
+  rotate: false
+  xy: 762, 120
+  size: 76, 113
+  orig: 76, 113
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_63
+  rotate: false
+  xy: 568, 671
+  size: 77, 76
+  orig: 77, 76
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_64
+  rotate: false
+  xy: 427, 11
+  size: 47, 75
+  orig: 47, 75
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_65
+  rotate: false
+  xy: 442, 152
+  size: 35, 58
+  orig: 35, 58
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_66
+  rotate: false
+  xy: 790, 758
+  size: 125, 89
+  orig: 125, 89
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_67
+  rotate: false
+  xy: 557, 145
+  size: 52, 168
+  orig: 52, 168
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_68
+  rotate: false
+  xy: 228, 397
+  size: 63, 223
+  orig: 63, 223
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_69
+  rotate: false
+  xy: 884, 87
+  size: 63, 37
+  orig: 63, 37
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_7
+  rotate: false
+  xy: 943, 392
+  size: 58, 65
+  orig: 58, 65
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_70
+  rotate: false
+  xy: 2, 3
+  size: 63, 40
+  orig: 63, 40
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_71
+  rotate: false
+  xy: 164, 4
+  size: 82, 39
+  orig: 82, 39
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_72
+  rotate: false
+  xy: 884, 126
+  size: 70, 37
+  orig: 70, 37
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_73
+  rotate: false
+  xy: 809, 323
+  size: 19, 19
+  orig: 19, 19
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_74
+  rotate: false
+  xy: 442, 212
+  size: 84, 26
+  orig: 84, 26
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_75
+  rotate: false
+  xy: 951, 911
+  size: 54, 25
+  orig: 54, 25
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_76
+  rotate: false
+  xy: 679, 142
+  size: 73, 91
+  orig: 73, 91
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_77
+  rotate: false
+  xy: 912, 636
+  size: 63, 120
+  orig: 63, 120
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_78
+  rotate: false
+  xy: 723, 344
+  size: 122, 70
+  orig: 122, 70
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_79
+  rotate: false
+  xy: 596, 646
+  size: 50, 23
+  orig: 50, 23
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_8
+  rotate: false
+  xy: 951, 865
+  size: 52, 44
+  orig: 52, 44
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_80
+  rotate: false
+  xy: 596, 622
+  size: 50, 22
+  orig: 50, 22
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_81
+  rotate: false
+  xy: 258, 133
+  size: 30, 37
+  orig: 30, 37
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_82
+  rotate: false
+  xy: 951, 938
+  size: 56, 36
+  orig: 56, 36
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_83
+  rotate: false
+  xy: 723, 318
+  size: 51, 24
+  orig: 51, 24
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_84
+  rotate: false
+  xy: 788, 38
+  size: 42, 15
+  orig: 42, 15
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_85
+  rotate: false
+  xy: 639, 318
+  size: 82, 96
+  orig: 82, 96
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_86
+  rotate: false
+  xy: 790, 849
+  size: 159, 125
+  orig: 159, 125
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_87
+  rotate: false
+  xy: 725, 416
+  size: 32, 158
+  orig: 32, 158
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_88
+  rotate: false
+  xy: 558, 315
+  size: 79, 305
+  orig: 79, 305
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_89
+  rotate: false
+  xy: 648, 576
+  size: 140, 398
+  orig: 140, 398
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_9
+  rotate: false
+  xy: 920, 459
+  size: 67, 119
+  orig: 67, 119
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_90
+  rotate: false
+  xy: 821, 451
+  size: 97, 127
+  orig: 97, 127
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_91
+  rotate: false
+  xy: 2, 45
+  size: 254, 186
+  orig: 254, 186
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_92
+  rotate: false
+  xy: 357, 240
+  size: 169, 71
+  orig: 169, 71
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_93
+  rotate: false
+  xy: 293, 397
+  size: 139, 40
+  orig: 139, 40
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_94
+  rotate: false
+  xy: 568, 622
+  size: 26, 47
+  orig: 26, 47
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_95
+  rotate: false
+  xy: 884, 298
+  size: 118, 56
+  orig: 118, 56
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_96
+  rotate: false
+  xy: 228, 263
+  size: 127, 132
+  orig: 127, 132
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_97
+  rotate: false
+  xy: 611, 2
+  size: 125, 62
+  orig: 125, 62
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_98
+  rotate: false
+  xy: 290, 88
+  size: 227, 61
+  orig: 227, 61
+  offset: 0, 0
+  index: -1
+lihui/da_zhende_99
+  rotate: false
+  xy: 611, 66
+  size: 149, 55
+  orig: 149, 55
+  offset: 0, 0
+  index: -1

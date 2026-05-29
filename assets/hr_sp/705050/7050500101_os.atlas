@@ -1,0 +1,251 @@
+
+7050500101_os.png
+size: 984,726
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/eff_bj
+  rotate: false
+  xy: 2, 212
+  size: 230, 512
+  orig: 230, 512
+  offset: 0, 0
+  index: -1
+texiao/tx_cd_00000
+  rotate: false
+  xy: 436, 494
+  size: 200, 100
+  orig: 200, 100
+  offset: 0, 0
+  index: -1
+texiao/tx_cd_00001
+  rotate: false
+  xy: 234, 220
+  size: 200, 100
+  orig: 200, 100
+  offset: 0, 0
+  index: -1
+texiao/tx_cd_00002
+  rotate: false
+  xy: 391, 392
+  size: 200, 100
+  orig: 200, 100
+  offset: 0, 0
+  index: -1
+texiao/tx_cd_00003
+  rotate: false
+  xy: 694, 534
+  size: 200, 100
+  orig: 200, 100
+  offset: 0, 0
+  index: -1
+texiao/tx_cdx
+  rotate: false
+  xy: 234, 322
+  size: 155, 200
+  orig: 155, 200
+  offset: 0, 0
+  index: -1
+texiao/tx_crosslight
+  rotate: false
+  xy: 854, 62
+  size: 124, 126
+  orig: 124, 126
+  offset: 0, 0
+  index: -1
+texiao/tx_dust
+  rotate: false
+  xy: 724, 9
+  size: 126, 33
+  orig: 126, 33
+  offset: 0, 0
+  index: -1
+texiao/tx_fse
+  rotate: false
+  xy: 204, 2
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_glow_a
+  rotate: false
+  xy: 204, 132
+  size: 100, 78
+  orig: 100, 78
+  offset: 0, 0
+  index: -1
+texiao/tx_glow_b
+  rotate: false
+  xy: 334, 2
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_guanban1
+  rotate: false
+  xy: 896, 570
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+texiao/tx_jian
+  rotate: false
+  xy: 854, 31
+  size: 128, 29
+  orig: 128, 29
+  offset: 0, 0
+  index: -1
+texiao/tx_knifelightline_a
+  rotate: false
+  xy: 694, 636
+  size: 256, 88
+  orig: 256, 88
+  offset: 0, 0
+  index: -1
+texiao/tx_kuosan
+  rotate: false
+  xy: 724, 44
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_line_a
+  rotate: false
+  xy: 696, 500
+  size: 128, 32
+  orig: 128, 32
+  offset: 0, 0
+  index: -1
+texiao/tx_line_b
+  rotate: false
+  xy: 826, 240
+  size: 128, 32
+  orig: 128, 32
+  offset: 0, 0
+  index: -1
+texiao/tx_particle
+  rotate: false
+  xy: 464, 2
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_particle_b
+  rotate: false
+  xy: 566, 262
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_particleline_b
+  rotate: false
+  xy: 696, 174
+  size: 122, 64
+  orig: 122, 64
+  offset: 0, 0
+  index: -1
+texiao/tx_quan
+  rotate: false
+  xy: 436, 596
+  size: 256, 128
+  orig: 256, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_quan_a
+  rotate: false
+  xy: 436, 262
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_quan_b
+  rotate: false
+  xy: 436, 132
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_radial_a
+  rotate: false
+  xy: 2, 10
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+texiao/tx_radial_b
+  rotate: false
+  xy: 234, 524
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+texiao/tx_sheet
+  rotate: false
+  xy: 306, 162
+  size: 128, 56
+  orig: 128, 56
+  offset: 0, 0
+  index: -1
+texiao/tx_shuibowei_0
+  rotate: false
+  xy: 566, 132
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_shuibowei_1
+  rotate: false
+  xy: 594, 2
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_shuibowei_2
+  rotate: false
+  xy: 696, 370
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_shuibowei_3
+  rotate: false
+  xy: 696, 240
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_shuibowei_4
+  rotate: false
+  xy: 826, 404
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_shuibowei_5
+  rotate: false
+  xy: 826, 274
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_tuowei2
+  rotate: false
+  xy: 852, 4
+  size: 128, 25
+  orig: 128, 25
+  offset: 0, 0
+  index: -1
+texiao/tx_xiantiao
+  rotate: false
+  xy: 306, 132
+  size: 128, 28
+  orig: 128, 28
+  offset: 0, 0
+  index: -1
+texiao/tx_xiaotiao
+  rotate: false
+  xy: 820, 190
+  size: 128, 48
+  orig: 128, 48
+  offset: 0, 0
+  index: -1

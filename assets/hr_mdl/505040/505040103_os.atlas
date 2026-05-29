@@ -1,0 +1,146 @@
+
+505040103_os.png
+size: 966,994
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_bagua
+  rotate: false
+  xy: 600, 259
+  size: 107, 68
+  orig: 107, 68
+  offset: 0, 0
+  index: -1
+lihui/da_dimian
+  rotate: false
+  xy: 298, 329
+  size: 395, 188
+  orig: 395, 188
+  offset: 0, 0
+  index: -1
+lihui/da_hanqi
+  rotate: false
+  xy: 2, 519
+  size: 597, 473
+  orig: 597, 473
+  offset: 0, 0
+  index: -1
+lihui/da_langjiaoa
+  rotate: false
+  xy: 356, 22
+  size: 123, 132
+  orig: 123, 132
+  offset: 0, 0
+  index: -1
+lihui/da_langjiaob
+  rotate: false
+  xy: 806, 756
+  size: 158, 236
+  orig: 158, 236
+  offset: 0, 0
+  index: -1
+lihui/da_langjiaoc
+  rotate: false
+  xy: 837, 86
+  size: 93, 178
+  orig: 93, 178
+  offset: 0, 0
+  index: -1
+lihui/da_langmaoa
+  rotate: false
+  xy: 695, 338
+  size: 167, 224
+  orig: 167, 224
+  offset: 0, 0
+  index: -1
+lihui/da_langmaob
+  rotate: false
+  xy: 544, 61
+  size: 42, 93
+  orig: 42, 93
+  offset: 0, 0
+  index: -1
+lihui/da_langmaoc
+  rotate: false
+  xy: 481, 36
+  size: 61, 118
+  orig: 61, 118
+  offset: 0, 0
+  index: -1
+lihui/da_langmaod
+  rotate: false
+  xy: 588, 36
+  size: 198, 34
+  orig: 198, 34
+  offset: 0, 0
+  index: -1
+lihui/da_langmaoe
+  rotate: false
+  xy: 788, 33
+  size: 171, 37
+  orig: 171, 37
+  offset: 0, 0
+  index: -1
+lihui/da_langshen
+  rotate: false
+  xy: 2, 2
+  size: 352, 183
+  orig: 352, 183
+  offset: 0, 0
+  index: -1
+lihui/da_langtuia
+  rotate: false
+  xy: 601, 564
+  size: 230, 111
+  orig: 230, 111
+  offset: 0, 0
+  index: -1
+lihui/da_langtuib
+  rotate: false
+  xy: 298, 221
+  size: 300, 106
+  orig: 300, 106
+  offset: 0, 0
+  index: -1
+lihui/da_langtuic
+  rotate: false
+  xy: 864, 266
+  size: 86, 300
+  orig: 86, 300
+  offset: 0, 0
+  index: -1
+lihui/da_langtuid
+  rotate: false
+  xy: 833, 568
+  size: 95, 186
+  orig: 95, 186
+  offset: 0, 0
+  index: -1
+lihui/da_mutou
+  rotate: false
+  xy: 356, 156
+  size: 263, 63
+  orig: 263, 63
+  offset: 0, 0
+  index: -1
+lihui/da_texiaof
+  rotate: false
+  xy: 709, 72
+  size: 126, 264
+  orig: 126, 264
+  offset: 0, 0
+  index: -1
+lihui/da_toubu
+  rotate: false
+  xy: 2, 187
+  size: 294, 330
+  orig: 294, 330
+  offset: 0, 0
+  index: -1
+lihui/da_weiba
+  rotate: false
+  xy: 601, 677
+  size: 203, 315
+  orig: 203, 315
+  offset: 0, 0
+  index: -1

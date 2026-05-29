@@ -1,0 +1,48 @@
+
+60060103_os.png
+size: 395,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/tx_guangmu
+  rotate: false
+  xy: 260, 0
+  size: 51, 128
+  orig: 51, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_guangxian_b
+  rotate: false
+  xy: 313, 0
+  size: 16, 128
+  orig: 16, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_guangyun
+  rotate: false
+  xy: 331, 64
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+texiao/tx_particle
+  rotate: false
+  xy: 0, 0
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_quan_a
+  rotate: false
+  xy: 130, 0
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+texiao/tx_xingxing
+  rotate: false
+  xy: 331, 23
+  size: 36, 39
+  orig: 36, 39
+  offset: 0, 0
+  index: -1

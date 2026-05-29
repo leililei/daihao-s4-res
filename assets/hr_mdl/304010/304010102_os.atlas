@@ -1,0 +1,48 @@
+
+304010102_os.png
+size: 963,463
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_txiao1
+  rotate: false
+  xy: 66, 138
+  size: 82, 325
+  orig: 82, 325
+  offset: 0, 0
+  index: -1
+lihui/da_txiao2
+  rotate: false
+  xy: 592, 19
+  size: 371, 150
+  orig: 371, 150
+  offset: 0, 0
+  index: -1
+lihui/da_txiao3
+  rotate: false
+  xy: 0, 129
+  size: 64, 334
+  orig: 64, 334
+  offset: 0, 0
+  index: -1
+lihui/da_txiao7
+  rotate: false
+  xy: 0, 3
+  size: 134, 124
+  orig: 134, 124
+  offset: 0, 0
+  index: -1
+lihui/da_txiao8
+  rotate: false
+  xy: 150, 0
+  size: 440, 169
+  orig: 440, 169
+  offset: 0, 0
+  index: -1
+lihui/da_txiao9
+  rotate: false
+  xy: 150, 171
+  size: 664, 292
+  orig: 664, 292
+  offset: 0, 0
+  index: -1

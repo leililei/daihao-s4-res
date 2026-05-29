@@ -1,0 +1,62 @@
+
+103010102_os.png
+size: 958,672
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_st1
+  rotate: false
+  xy: 385, 14
+  size: 31, 57
+  orig: 31, 57
+  offset: 0, 0
+  index: -1
+lihui/da_st2
+  rotate: false
+  xy: 540, 216
+  size: 38, 85
+  orig: 38, 85
+  offset: 0, 0
+  index: -1
+lihui/da_st3
+  rotate: false
+  xy: 807, 57
+  size: 127, 244
+  orig: 127, 244
+  offset: 0, 0
+  index: -1
+lihui/da_st4
+  rotate: false
+  xy: 385, 73
+  size: 283, 113
+  orig: 283, 113
+  offset: 0, 0
+  index: -1
+lihui/da_tx
+  rotate: false
+  xy: 0, 188
+  size: 538, 484
+  orig: 538, 484
+  offset: 0, 0
+  index: -1
+lihui/da_txh1
+  rotate: false
+  xy: 0, 23
+  size: 383, 163
+  orig: 383, 163
+  offset: 0, 0
+  index: -1
+lihui/da_txh11
+  rotate: false
+  xy: 670, 0
+  size: 135, 301
+  orig: 135, 301
+  offset: 0, 0
+  index: -1
+lihui/da_txh2
+  rotate: false
+  xy: 540, 303
+  size: 418, 369
+  orig: 418, 369
+  offset: 0, 0
+  index: -1

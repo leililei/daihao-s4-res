@@ -1,0 +1,90 @@
+
+105030102_os.png
+size: 963,950
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_beijing1
+  rotate: false
+  xy: 281, 258
+  size: 162, 262
+  orig: 162, 262
+  offset: 0, 0
+  index: -1
+lihui/da_binglong_1
+  rotate: false
+  xy: 742, 63
+  size: 104, 145
+  orig: 104, 145
+  offset: 0, 0
+  index: -1
+lihui/da_binglong_2
+  rotate: false
+  xy: 516, 82
+  size: 224, 438
+  orig: 224, 438
+  offset: 0, 0
+  index: -1
+lihui/da_binglong_3
+  rotate: false
+  xy: 281, 522
+  size: 680, 426
+  orig: 680, 426
+  offset: 0, 0
+  index: -1
+lihui/da_binglong_4
+  rotate: false
+  xy: 2, 249
+  size: 277, 699
+  orig: 277, 699
+  offset: 0, 0
+  index: -1
+lihui/da_binglong_5
+  rotate: false
+  xy: 742, 210
+  size: 141, 220
+  orig: 141, 220
+  offset: 0, 0
+  index: -1
+lihui/da_qianjing1a
+  rotate: false
+  xy: 2, 2
+  size: 512, 245
+  orig: 512, 245
+  offset: 0, 0
+  index: -1
+lihui/da_texiao_1
+  rotate: false
+  xy: 742, 432
+  size: 184, 88
+  orig: 184, 88
+  offset: 0, 0
+  index: -1
+lihui/da_texiao_2
+  rotate: false
+  xy: 445, 423
+  size: 46, 97
+  orig: 46, 97
+  offset: 0, 0
+  index: -1
+lihui/da_texiao_3
+  rotate: false
+  xy: 885, 344
+  size: 76, 86
+  orig: 76, 86
+  offset: 0, 0
+  index: -1
+lihui/da_texiao_4
+  rotate: false
+  xy: 445, 293
+  size: 39, 128
+  orig: 39, 128
+  offset: 0, 0
+  index: -1
+lihui/da_texiao_5
+  rotate: false
+  xy: 848, 80
+  size: 107, 128
+  orig: 107, 128
+  offset: 0, 0
+  index: -1

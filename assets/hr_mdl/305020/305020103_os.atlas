@@ -1,0 +1,55 @@
+
+305020102_os.png
+size: 1006,987
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_beijin
+  rotate: false
+  xy: 0, 87
+  size: 600, 591
+  orig: 600, 591
+  offset: 0, 0
+  index: -1
+lihui/da_huo1
+  rotate: false
+  xy: 602, 348
+  size: 377, 179
+  orig: 377, 179
+  offset: 0, 0
+  index: -1
+lihui/da_huo2
+  rotate: false
+  xy: 602, 0
+  size: 152, 255
+  orig: 152, 255
+  offset: 0, 0
+  index: -1
+lihui/da_huo3
+  rotate: false
+  xy: 0, 680
+  size: 923, 307
+  orig: 923, 307
+  offset: 0, 0
+  index: -1
+lihui/da_huoyan
+  rotate: false
+  xy: 602, 529
+  size: 404, 149
+  orig: 404, 149
+  offset: 0, 0
+  index: -1
+lihui/da_szhu1
+  rotate: false
+  xy: 602, 257
+  size: 315, 89
+  orig: 315, 89
+  offset: 0, 0
+  index: -1
+lihui/da_szhu2
+  rotate: false
+  xy: 756, 215
+  size: 192, 40
+  orig: 192, 40
+  offset: 0, 0
+  index: -1

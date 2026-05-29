@@ -1,0 +1,258 @@
+
+405030101_os.png
+size: 991,1003
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_1shouh
+  rotate: false
+  xy: 354, 717
+  size: 44, 34
+  orig: 44, 34
+  offset: 0, 0
+  index: -1
+lihui/da_bozi
+  rotate: false
+  xy: 279, 544
+  size: 47, 59
+  orig: 47, 59
+  offset: 0, 0
+  index: -1
+lihui/da_chibang_1
+  rotate: false
+  xy: 2, 794
+  size: 533, 162
+  orig: 533, 162
+  offset: 0, 0
+  index: -1
+lihui/da_chibang_2
+  rotate: false
+  xy: 182, 99
+  size: 95, 503
+  orig: 95, 503
+  offset: 0, 0
+  index: -1
+lihui/da_chibang_3
+  rotate: false
+  xy: 345, 604
+  size: 272, 110
+  orig: 272, 110
+  offset: 0, 0
+  index: -1
+lihui/da_chibang_4
+  rotate: false
+  xy: 910, 61
+  size: 79, 232
+  orig: 79, 232
+  offset: 0, 0
+  index: -1
+lihui/da_dunpai
+  rotate: false
+  xy: 2, 99
+  size: 178, 563
+  orig: 178, 563
+  offset: 0, 0
+  index: -1
+lihui/da_ershi
+  rotate: false
+  xy: 499, 765
+  size: 25, 27
+  orig: 25, 27
+  offset: 0, 0
+  index: -1
+lihui/da_hjianjia
+  rotate: false
+  xy: 678, 163
+  size: 74, 130
+  orig: 74, 130
+  offset: 0, 0
+  index: -1
+lihui/da_houshou
+  rotate: false
+  xy: 834, 45
+  size: 74, 248
+  orig: 74, 248
+  offset: 0, 0
+  index: -1
+lihui/da_htui_1
+  rotate: false
+  xy: 375, 102
+  size: 90, 191
+  orig: 90, 191
+  offset: 0, 0
+  index: -1
+lihui/da_htui_2
+  rotate: false
+  xy: 279, 186
+  size: 77, 356
+  orig: 77, 356
+  offset: 0, 0
+  index: -1
+lihui/da_jianjia
+  rotate: false
+  xy: 449, 500
+  size: 136, 102
+  orig: 136, 102
+  offset: 0, 0
+  index: -1
+lihui/da_pifeng_1
+  rotate: false
+  xy: 585, 295
+  size: 391, 155
+  orig: 391, 155
+  offset: 0, 0
+  index: -1
+lihui/da_pifeng_2
+  rotate: false
+  xy: 587, 452
+  size: 398, 134
+  orig: 398, 134
+  offset: 0, 0
+  index: -1
+lihui/da_qshou_1
+  rotate: false
+  xy: 619, 588
+  size: 245, 74
+  orig: 245, 74
+  offset: 0, 0
+  index: -1
+lihui/da_qshou_2
+  rotate: false
+  xy: 866, 602
+  size: 46, 60
+  orig: 46, 60
+  offset: 0, 0
+  index: -1
+lihui/da_qtui_1
+  rotate: false
+  xy: 140, 3
+  size: 203, 94
+  orig: 203, 94
+  offset: 0, 0
+  index: -1
+lihui/da_qtui_2
+  rotate: false
+  xy: 449, 30
+  size: 383, 70
+  orig: 383, 70
+  offset: 0, 0
+  index: -1
+lihui/da_qugan
+  rotate: false
+  xy: 467, 132
+  size: 126, 161
+  orig: 126, 161
+  offset: 0, 0
+  index: -1
+lihui/da_qunzi_1
+  rotate: false
+  xy: 375, 315
+  size: 208, 161
+  orig: 208, 161
+  offset: 0, 0
+  index: -1
+lihui/da_qunzi_2
+  rotate: false
+  xy: 83, 673
+  size: 105, 41
+  orig: 105, 41
+  offset: 0, 0
+  index: -1
+lihui/da_tou
+  rotate: false
+  xy: 279, 99
+  size: 94, 85
+  orig: 94, 85
+  offset: 0, 0
+  index: -1
+lihui/da_toufa_1
+  rotate: false
+  xy: 537, 808
+  size: 123, 148
+  orig: 123, 148
+  offset: 0, 0
+  index: -1
+lihui/da_toufa_2
+  rotate: false
+  xy: 2, 666
+  size: 79, 48
+  orig: 79, 48
+  offset: 0, 0
+  index: -1
+lihui/da_toufa_3
+  rotate: false
+  xy: 662, 664
+  size: 314, 211
+  orig: 314, 211
+  offset: 0, 0
+  index: -1
+lihui/da_toushi_1
+  rotate: false
+  xy: 595, 143
+  size: 81, 150
+  orig: 81, 150
+  offset: 0, 0
+  index: -1
+lihui/da_toushi_2
+  rotate: false
+  xy: 190, 605
+  size: 106, 109
+  orig: 106, 109
+  offset: 0, 0
+  index: -1
+lihui/da_toushi_3
+  rotate: false
+  xy: 354, 753
+  size: 143, 39
+  orig: 143, 39
+  offset: 0, 0
+  index: -1
+lihui/da_wuqi_1
+  rotate: false
+  xy: 664, 877
+  size: 316, 124
+  orig: 316, 124
+  offset: 0, 0
+  index: -1
+lihui/da_wuqi_2
+  rotate: false
+  xy: 2, 958
+  size: 660, 43
+  orig: 660, 43
+  offset: 0, 0
+  index: -1
+lihui/da_xiong
+  rotate: false
+  xy: 2, 2
+  size: 136, 95
+  orig: 136, 95
+  offset: 0, 0
+  index: -1
+lihui/da_yaojia_1
+  rotate: false
+  xy: 345, 8
+  size: 102, 89
+  orig: 102, 89
+  offset: 0, 0
+  index: -1
+lihui/da_yaojia_2
+  rotate: false
+  xy: 375, 478
+  size: 67, 124
+  orig: 67, 124
+  offset: 0, 0
+  index: -1
+lihui/da_yaojia_3
+  rotate: false
+  xy: 537, 716
+  size: 112, 90
+  orig: 112, 90
+  offset: 0, 0
+  index: -1
+lihui/da_yingyin
+  rotate: false
+  xy: 2, 716
+  size: 350, 76
+  orig: 350, 76
+  offset: 0, 0
+  index: -1

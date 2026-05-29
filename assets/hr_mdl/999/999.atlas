@@ -1,0 +1,20 @@
+
+999.png
+size: 66,242
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_bingzhui2
+  rotate: false
+  xy: 0, 64
+  size: 66, 178
+  orig: 66, 178
+  offset: 0, 0
+  index: -1
+fx_btu
+  rotate: false
+  xy: 0, 0
+  size: 40, 62
+  orig: 40, 62
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,104 @@
+
+501.png
+size: 1009,742
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chiban_a
+  rotate: false
+  xy: 474, 240
+  size: 204, 500
+  orig: 204, 500
+  offset: 0, 0
+  index: -1
+chiban_b
+  rotate: false
+  xy: 2, 2
+  size: 416, 96
+  orig: 416, 96
+  offset: 0, 0
+  index: -1
+s_halos
+  rotate: false
+  xy: 872, 377
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+s_xingguang
+  rotate: false
+  xy: 946, 57
+  size: 57, 61
+  orig: 57, 61
+  offset: 0, 0
+  index: -1
+yanpi
+  rotate: false
+  xy: 680, 256
+  size: 210, 87
+  orig: 210, 87
+  offset: 0, 0
+  index: -1
+yanzhu
+  rotate: false
+  xy: 680, 345
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+zhuti
+  rotate: false
+  xy: 2, 100
+  size: 470, 640
+  orig: 470, 640
+  offset: 0, 0
+  index: -1
+zhuti_guang_00001
+  rotate: false
+  xy: 835, 28
+  size: 109, 90
+  orig: 109, 90
+  offset: 0, 0
+  index: -1
+zhuti_guang_00003
+  rotate: false
+  xy: 835, 120
+  size: 164, 134
+  orig: 164, 134
+  offset: 0, 0
+  index: -1
+zhuti_guang_00005
+  rotate: false
+  xy: 474, 67
+  size: 188, 171
+  orig: 188, 171
+  offset: 0, 0
+  index: -1
+zhuti_guang_00007
+  rotate: false
+  xy: 680, 537
+  size: 194, 203
+  orig: 194, 203
+  offset: 0, 0
+  index: -1
+zhuti_guang_00009
+  rotate: false
+  xy: 664, 32
+  size: 169, 206
+  orig: 169, 206
+  offset: 0, 0
+  index: -1
+zhuti_guang_00011
+  rotate: false
+  xy: 876, 540
+  size: 131, 200
+  orig: 131, 200
+  offset: 0, 0
+  index: -1
+zhuti_guang_00013
+  rotate: false
+  xy: 872, 443
+  size: 64, 92
+  orig: 64, 92
+  offset: 0, 0
+  index: -1

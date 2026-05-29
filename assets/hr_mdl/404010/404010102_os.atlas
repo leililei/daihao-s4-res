@@ -1,0 +1,83 @@
+
+404010102_os.png
+size: 929,821
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+lihui/da_huabane
+  rotate: false
+  xy: 517, 140
+  size: 31, 43
+  orig: 31, 43
+  offset: 0, 0
+  index: -1
+lihui/da_huabang
+  rotate: false
+  xy: 372, 44
+  size: 103, 38
+  orig: 103, 38
+  offset: 0, 0
+  index: -1
+lihui/da_huabanj
+  rotate: false
+  xy: 517, 185
+  size: 49, 27
+  orig: 49, 27
+  offset: 0, 0
+  index: -1
+lihui/da_huabank
+  rotate: false
+  xy: 477, 64
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+lihui/da_huabanl
+  rotate: false
+  xy: 372, 12
+  size: 28, 30
+  orig: 28, 30
+  offset: 0, 0
+  index: -1
+lihui/da_huabanm
+  rotate: false
+  xy: 372, 84
+  size: 143, 128
+  orig: 143, 128
+  offset: 0, 0
+  index: -1
+lihui/da_huabann
+  rotate: false
+  xy: 0, 0
+  size: 370, 212
+  orig: 370, 212
+  offset: 0, 0
+  index: -1
+lihui/da_shumua
+  rotate: false
+  xy: 787, 352
+  size: 142, 469
+  orig: 142, 469
+  offset: 0, 0
+  index: -1
+lihui/da_shumuac
+  rotate: false
+  xy: 581, 399
+  size: 204, 422
+  orig: 204, 422
+  offset: 0, 0
+  index: -1
+lihui/da_shumuad
+  rotate: false
+  xy: 0, 214
+  size: 579, 607
+  orig: 579, 607
+  offset: 0, 0
+  index: -1
+lihui/da_shumub
+  rotate: false
+  xy: 581, 108
+  size: 189, 289
+  orig: 189, 289
+  offset: 0, 0
+  index: -1

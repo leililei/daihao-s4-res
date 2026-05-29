@@ -1,0 +1,628 @@
+
+403020101_os.png
+size: 1024,925
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_heibeihui_chibang2_91
+  rotate: false
+  xy: 787, 553
+  size: 171, 122
+  orig: 171, 122
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_chibang4_95
+  rotate: false
+  xy: 516, 83
+  size: 108, 218
+  orig: 108, 218
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_chibang_89
+  rotate: false
+  xy: 0, 179
+  size: 514, 166
+  orig: 514, 166
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_daizi1_02
+  rotate: false
+  xy: 0, 663
+  size: 184, 76
+  orig: 184, 76
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_daizi21_02
+  rotate: false
+  xy: 917, 892
+  size: 37, 33
+  orig: 37, 33
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_daizi24_03
+  rotate: false
+  xy: 176, 867
+  size: 149, 39
+  orig: 149, 39
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_daizi2_22
+  rotate: false
+  xy: 727, 895
+  size: 63, 30
+  orig: 63, 30
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_houtoufa224_98
+  rotate: false
+  xy: 372, 732
+  size: 171, 61
+  orig: 171, 61
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_houtoufa24_96
+  rotate: false
+  xy: 426, 860
+  size: 148, 43
+  orig: 148, 43
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_houtoufa2_97
+  rotate: false
+  xy: 938, 358
+  size: 54, 170
+  orig: 54, 170
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_houtoufa53_99
+  rotate: false
+  xy: 0, 532
+  size: 177, 129
+  orig: 177, 129
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_jiao1_23
+  rotate: false
+  xy: 667, 846
+  size: 60, 47
+  orig: 60, 47
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_jiao1_59_1
+  rotate: false
+  xy: 248, 803
+  size: 160, 56
+  orig: 160, 56
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_jiao2_26
+  rotate: false
+  xy: 860, 894
+  size: 55, 31
+  orig: 55, 31
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_jiao2_61
+  rotate: false
+  xy: 186, 656
+  size: 142, 83
+  orig: 142, 83
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_meimao_32
+  rotate: false
+  xy: 226, 909
+  size: 67, 16
+  orig: 67, 16
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_saihon_43
+  rotate: false
+  xy: 602, 900
+  size: 70, 25
+  orig: 70, 25
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shenti13_86_0
+  rotate: false
+  xy: 792, 895
+  size: 32, 30
+  orig: 32, 30
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shenti13_86_1
+  rotate: false
+  xy: 826, 895
+  size: 32, 30
+  orig: 32, 30
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shenti1_87_0
+  rotate: false
+  xy: 708, 409
+  size: 178, 142
+  orig: 178, 142
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shenti1_87_01
+  rotate: false
+  xy: 73, 874
+  size: 86, 35
+  orig: 86, 35
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shenti1_87_1
+  rotate: false
+  xy: 129, 359
+  size: 178, 142
+  orig: 178, 142
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shou1_67
+  rotate: false
+  xy: 960, 832
+  size: 26, 58
+  orig: 26, 58
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shou3_74
+  rotate: false
+  xy: 0, 823
+  size: 148, 49
+  orig: 148, 49
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shou4_81
+  rotate: false
+  xy: 388, 906
+  size: 35, 19
+  orig: 35, 19
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shou5_85
+  rotate: false
+  xy: 327, 864
+  size: 71, 40
+  orig: 71, 40
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shouzhang_75
+  rotate: false
+  xy: 674, 896
+  size: 51, 29
+  orig: 51, 29
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shouzhi2_64
+  rotate: false
+  xy: 1008, 888
+  size: 16, 37
+  orig: 16, 37
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shouzhi2_68
+  rotate: false
+  xy: 467, 905
+  size: 61, 20
+  orig: 61, 20
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shouzhi3_69
+  rotate: false
+  xy: 295, 908
+  size: 31, 17
+  orig: 31, 17
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shouzhi4_70
+  rotate: false
+  xy: 956, 892
+  size: 36, 33
+  orig: 36, 33
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shouzhi5_71
+  rotate: false
+  xy: 425, 906
+  size: 40, 19
+  orig: 40, 19
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shouzhi6_72
+  rotate: false
+  xy: 912, 838
+  size: 46, 52
+  orig: 46, 52
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shouzhi6_77
+  rotate: false
+  xy: 994, 890
+  size: 12, 35
+  orig: 12, 35
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shouzhi7_78
+  rotate: false
+  xy: 161, 871
+  size: 13, 37
+  orig: 13, 37
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shouzhi8_79
+  rotate: false
+  xy: 400, 861
+  size: 24, 43
+  orig: 24, 43
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_shouzhi9_80
+  rotate: false
+  xy: 41, 912
+  size: 43, 13
+  orig: 43, 13
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_tou_83
+  rotate: false
+  xy: 623, 604
+  size: 91, 116
+  orig: 91, 116
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_toufa1_24
+  rotate: false
+  xy: 729, 846
+  size: 97, 47
+  orig: 97, 47
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_toufa2_25
+  rotate: false
+  xy: 576, 853
+  size: 89, 45
+  orig: 89, 45
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_toufa3_27
+  rotate: false
+  xy: 0, 876
+  size: 71, 34
+  orig: 71, 34
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_toufa4_28
+  rotate: false
+  xy: 330, 641
+  size: 41, 89
+  orig: 41, 89
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_toufa5_29
+  rotate: false
+  xy: 960, 530
+  size: 52, 145
+  orig: 52, 145
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_toufa6_30
+  rotate: false
+  xy: 810, 179
+  size: 44, 228
+  orig: 44, 228
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_toufa7_31
+  rotate: false
+  xy: 150, 811
+  size: 96, 54
+  orig: 96, 54
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_tui1_55_0
+  rotate: false
+  xy: 410, 795
+  size: 229, 56
+  orig: 229, 56
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_tui1_55_1
+  rotate: false
+  xy: 641, 785
+  size: 229, 56
+  orig: 229, 56
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_tui3_57_0
+  rotate: false
+  xy: 708, 190
+  size: 100, 217
+  orig: 100, 217
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_tui3_57_1
+  rotate: false
+  xy: 856, 139
+  size: 100, 217
+  orig: 100, 217
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_tui4_58_0
+  rotate: false
+  xy: 179, 503
+  size: 70, 151
+  orig: 70, 151
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_tui4_58_1
+  rotate: false
+  xy: 251, 503
+  size: 70, 151
+  orig: 70, 151
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_tui5_56_0
+  rotate: false
+  xy: 485, 610
+  size: 67, 110
+  orig: 67, 110
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_tui5_56_1
+  rotate: false
+  xy: 554, 610
+  size: 67, 110
+  orig: 67, 110
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_tui5_60
+  rotate: false
+  xy: 545, 722
+  size: 206, 61
+  orig: 206, 61
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_xiong13_49
+  rotate: false
+  xy: 103, 911
+  size: 16, 14
+  orig: 16, 14
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_xiong1_50_0
+  rotate: false
+  xy: 753, 706
+  size: 83, 77
+  orig: 83, 77
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_xiong1_50_1
+  rotate: false
+  xy: 903, 677
+  size: 83, 77
+  orig: 83, 77
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_xiong2_51_0
+  rotate: false
+  xy: 917, 756
+  size: 91, 69
+  orig: 91, 69
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_xiong2_51_1
+  rotate: false
+  xy: 0, 752
+  size: 91, 69
+  orig: 91, 69
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yanjing1_33
+  rotate: false
+  xy: 530, 905
+  size: 27, 20
+  orig: 27, 20
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yanjing2_34
+  rotate: false
+  xy: 0, 914
+  size: 16, 11
+  orig: 16, 11
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yanjing3_35
+  rotate: false
+  xy: 86, 912
+  size: 15, 13
+  orig: 15, 13
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yanjing4_36
+  rotate: false
+  xy: 121, 911
+  size: 21, 14
+  orig: 21, 14
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yanjing5_37
+  rotate: false
+  xy: 167, 910
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yanjing6_38
+  rotate: false
+  xy: 328, 907
+  size: 33, 18
+  orig: 33, 18
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yanjing7_39
+  rotate: false
+  xy: 18, 914
+  size: 21, 11
+  orig: 21, 11
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yanjing8_40
+  rotate: false
+  xy: 182, 910
+  size: 17, 15
+  orig: 17, 15
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yanjing9_41
+  rotate: false
+  xy: 201, 910
+  size: 23, 15
+  orig: 23, 15
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yifu10_90
+  rotate: false
+  xy: 93, 741
+  size: 277, 60
+  orig: 277, 60
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yifu1_45
+  rotate: false
+  xy: 828, 843
+  size: 82, 49
+  orig: 82, 49
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yifu2_44
+  rotate: false
+  xy: 872, 765
+  size: 43, 71
+  orig: 43, 71
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yifu2_52_0
+  rotate: false
+  xy: 716, 569
+  size: 69, 135
+  orig: 69, 135
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yifu2_52_1
+  rotate: false
+  xy: 595, 303
+  size: 111, 186
+  orig: 111, 186
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yifu3_53
+  rotate: false
+  xy: 309, 347
+  size: 284, 142
+  orig: 284, 142
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yifu4_54
+  rotate: false
+  xy: 888, 383
+  size: 48, 168
+  orig: 48, 168
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yifu5_62
+  rotate: false
+  xy: 373, 624
+  size: 46, 106
+  orig: 46, 106
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yifu6_63
+  rotate: false
+  xy: 0, 361
+  size: 127, 169
+  orig: 127, 169
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yifu7_92
+  rotate: false
+  xy: 323, 491
+  size: 383, 111
+  orig: 383, 111
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yifu8_88
+  rotate: false
+  xy: 0, 0
+  size: 308, 177
+  orig: 308, 177
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yifu9_93
+  rotate: false
+  xy: 421, 623
+  size: 62, 107
+  orig: 62, 107
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_youer_82
+  rotate: false
+  xy: 559, 905
+  size: 41, 20
+  orig: 41, 20
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yumao5_48
+  rotate: false
+  xy: 988, 827
+  size: 19, 59
+  orig: 19, 59
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_yumao_47
+  rotate: false
+  xy: 838, 679
+  size: 63, 84
+  orig: 63, 84
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_zhui_42
+  rotate: false
+  xy: 144, 911
+  size: 21, 14
+  orig: 21, 14
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_zuoer_84
+  rotate: false
+  xy: 363, 907
+  size: 23, 18
+  orig: 23, 18
+  offset: 0, 0
+  index: -1
+
+403020101_os2.png
+size: 645,530
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_heibeihui_chibang3_94
+  rotate: false
+  xy: 0, 20
+  size: 203, 510
+  orig: 203, 510
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_houtoufa74_100
+  rotate: false
+  xy: 205, 0
+  size: 250, 279
+  orig: 250, 279
+  offset: 0, 0
+  index: -1
+lihui/da_heibeihui_wuqi_65a
+  rotate: false
+  xy: 205, 281
+  size: 440, 249
+  orig: 440, 249
+  offset: 0, 0
+  index: -1

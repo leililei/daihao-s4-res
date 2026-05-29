@@ -1,0 +1,398 @@
+
+205010001_os.png
+size: 497,388
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+moxing/role_chibang1
+  rotate: false
+  xy: 55, 196
+  size: 80, 190
+  orig: 80, 190
+  offset: 0, 0
+  index: -1
+moxing/role_shenti
+  rotate: false
+  xy: 361, 222
+  size: 50, 60
+  orig: 50, 60
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_bo1
+  rotate: false
+  xy: 369, 207
+  size: 14, 13
+  orig: 14, 13
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_bo2
+  rotate: false
+  xy: 406, 49
+  size: 21, 26
+  orig: 21, 26
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_kua
+  rotate: false
+  xy: 452, 59
+  size: 38, 25
+  orig: 38, 25
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_lshou1
+  rotate: false
+  xy: 397, 125
+  size: 27, 21
+  orig: 27, 21
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_lshou2
+  rotate: false
+  xy: 413, 234
+  size: 18, 22
+  orig: 18, 22
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_lshou3
+  rotate: false
+  xy: 433, 182
+  size: 44, 26
+  orig: 44, 26
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_lshou4
+  rotate: false
+  xy: 369, 124
+  size: 26, 38
+  orig: 26, 38
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_lshou5
+  rotate: false
+  xy: 409, 3
+  size: 25, 44
+  orig: 25, 44
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_lshou6
+  rotate: false
+  xy: 390, 284
+  size: 41, 19
+  orig: 41, 19
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_lshou7
+  rotate: false
+  xy: 397, 148
+  size: 27, 22
+  orig: 27, 22
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_ltui1
+  rotate: false
+  xy: 439, 86
+  size: 22, 37
+  orig: 22, 37
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_ltui2
+  rotate: false
+  xy: 463, 105
+  size: 24, 18
+  orig: 24, 18
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_ltui3
+  rotate: false
+  xy: 48, 8
+  size: 25, 61
+  orig: 25, 61
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_ltui4
+  rotate: false
+  xy: 459, 33
+  size: 22, 24
+  orig: 22, 24
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_ltui5
+  rotate: false
+  xy: 18, 6
+  size: 28, 63
+  orig: 28, 63
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_qunbai1
+  rotate: false
+  xy: 137, 202
+  size: 115, 74
+  orig: 115, 74
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_qunbai1a
+  rotate: false
+  xy: 158, 281
+  size: 134, 105
+  orig: 134, 105
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_qunbai1a1
+  rotate: false
+  xy: 163, 95
+  size: 134, 105
+  orig: 134, 105
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_qunbai2
+  rotate: false
+  xy: 360, 43
+  size: 23, 51
+  orig: 23, 51
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_qunbai3
+  rotate: false
+  xy: 18, 71
+  size: 37, 114
+  orig: 37, 114
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_rshou1
+  rotate: false
+  xy: 299, 95
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_rshou2
+  rotate: false
+  xy: 459, 13
+  size: 21, 18
+  orig: 21, 18
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_rshou3
+  rotate: false
+  xy: 385, 77
+  size: 25, 45
+  orig: 25, 45
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_rshou4
+  rotate: false
+  xy: 360, 4
+  size: 26, 37
+  orig: 26, 37
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_rshou5
+  rotate: false
+  xy: 433, 155
+  size: 44, 25
+  orig: 44, 25
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_rshou6
+  rotate: false
+  xy: 388, 4
+  size: 19, 41
+  orig: 19, 41
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_rshou7
+  rotate: false
+  xy: 429, 49
+  size: 21, 35
+  orig: 21, 35
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_rtui1
+  rotate: false
+  xy: 395, 172
+  size: 36, 22
+  orig: 36, 22
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_rtui2
+  rotate: false
+  xy: 413, 258
+  size: 18, 24
+  orig: 18, 24
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_rtui3
+  rotate: false
+  xy: 322, 96
+  size: 61, 26
+  orig: 61, 26
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_rtui4
+  rotate: false
+  xy: 385, 47
+  size: 19, 28
+  orig: 19, 28
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_rtui5
+  rotate: false
+  xy: 426, 125
+  size: 63, 28
+  orig: 63, 28
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_xiong
+  rotate: false
+  xy: 433, 210
+  size: 47, 31
+  orig: 47, 31
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_yao1
+  rotate: false
+  xy: 369, 166
+  size: 24, 28
+  orig: 24, 28
+  offset: 0, 0
+  index: -1
+moxing/role_shenti_yao2
+  rotate: false
+  xy: 479, 187
+  size: 16, 21
+  orig: 16, 21
+  offset: 0, 0
+  index: -1
+moxing/role_shentia
+  rotate: false
+  xy: 433, 243
+  size: 50, 60
+  orig: 50, 60
+  offset: 0, 0
+  index: -1
+moxing/role_tou
+  rotate: false
+  xy: 254, 208
+  size: 72, 71
+  orig: 72, 71
+  offset: 0, 0
+  index: -1
+moxing/role_tou_toufa1
+  rotate: false
+  xy: 150, 4
+  size: 55, 76
+  orig: 55, 76
+  offset: 0, 0
+  index: -1
+moxing/role_tou_toufa2
+  rotate: false
+  xy: 121, 3
+  size: 27, 77
+  orig: 27, 77
+  offset: 0, 0
+  index: -1
+moxing/role_tou_toufa3
+  rotate: false
+  xy: 75, 2
+  size: 44, 78
+  orig: 44, 78
+  offset: 0, 0
+  index: -1
+moxing/role_tou_toufa4
+  rotate: false
+  xy: 412, 86
+  size: 25, 37
+  orig: 25, 37
+  offset: 0, 0
+  index: -1
+moxing/role_tou_toufa5
+  rotate: false
+  xy: 436, 21
+  size: 21, 26
+  orig: 21, 26
+  offset: 0, 0
+  index: -1
+moxing/role_tou_toufa6
+  rotate: false
+  xy: 328, 211
+  size: 31, 71
+  orig: 31, 71
+  offset: 0, 0
+  index: -1
+moxing/role_tou_toufa7
+  rotate: false
+  xy: 294, 284
+  size: 94, 102
+  orig: 94, 102
+  offset: 0, 0
+  index: -1
+moxing/role_tou_toufa7a
+  rotate: false
+  xy: 57, 82
+  size: 104, 112
+  orig: 104, 112
+  offset: 0, 0
+  index: -1
+moxing/role_tou_toushi1
+  rotate: false
+  xy: 390, 305
+  size: 93, 81
+  orig: 93, 81
+  offset: 0, 0
+  index: -1
+moxing/role_tou_toushi2
+  rotate: false
+  xy: 251, 10
+  size: 107, 83
+  orig: 107, 83
+  offset: 0, 0
+  index: -1
+moxing/role_wuqi_1
+  rotate: false
+  xy: 479, 164
+  size: 16, 21
+  orig: 16, 21
+  offset: 0, 0
+  index: -1
+moxing/role_wuqi_2
+  rotate: false
+  xy: 2, 187
+  size: 51, 199
+  orig: 51, 199
+  offset: 0, 0
+  index: -1
+moxing/role_wuqi_3
+  rotate: false
+  xy: 207, 2
+  size: 42, 91
+  orig: 42, 91
+  offset: 0, 0
+  index: -1
+moxing/role_wuqi_4
+  rotate: false
+  xy: 299, 124
+  size: 68, 82
+  orig: 68, 82
+  offset: 0, 0
+  index: -1
+moxing/role_wuqi_5
+  rotate: false
+  xy: 2, 15
+  size: 14, 170
+  orig: 14, 170
+  offset: 0, 0
+  index: -1
+moxing/role_wuqi_6
+  rotate: false
+  xy: 137, 278
+  size: 19, 108
+  orig: 19, 108
+  offset: 0, 0
+  index: -1
+moxing/touying
+  rotate: false
+  xy: 385, 196
+  size: 46, 24
+  orig: 46, 24
+  offset: 0, 0
+  index: -1

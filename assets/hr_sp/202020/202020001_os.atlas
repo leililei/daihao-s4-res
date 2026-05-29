@@ -1,0 +1,377 @@
+
+202020001_os.png
+size: 388,388
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+moxing/da_bozi
+  rotate: false
+  xy: 193, 61
+  size: 20, 25
+  orig: 20, 25
+  offset: 0, 0
+  index: -1
+moxing/da_erduo
+  rotate: false
+  xy: 286, 5
+  size: 17, 25
+  orig: 17, 25
+  offset: 0, 0
+  index: -1
+moxing/da_jiao_1
+  rotate: false
+  xy: 262, 181
+  size: 38, 89
+  orig: 38, 89
+  offset: 0, 0
+  index: -1
+moxing/da_jiao_2
+  rotate: false
+  xy: 216, 189
+  size: 44, 81
+  orig: 44, 81
+  offset: 0, 0
+  index: -1
+moxing/da_kua
+  rotate: false
+  xy: 316, 144
+  size: 42, 34
+  orig: 42, 34
+  offset: 0, 0
+  index: -1
+moxing/da_lingdang_1
+  rotate: false
+  xy: 228, 7
+  size: 27, 27
+  orig: 27, 27
+  offset: 0, 0
+  index: -1
+moxing/da_lingdang_2
+  rotate: false
+  xy: 360, 151
+  size: 26, 28
+  orig: 26, 28
+  offset: 0, 0
+  index: -1
+moxing/da_qunbai_1
+  rotate: false
+  xy: 261, 52
+  size: 44, 23
+  orig: 44, 23
+  offset: 0, 0
+  index: -1
+moxing/da_qunbai_2
+  rotate: false
+  xy: 108, 61
+  size: 83, 25
+  orig: 83, 25
+  offset: 0, 0
+  index: -1
+moxing/da_qunbai_3
+  rotate: false
+  xy: 359, 181
+  size: 27, 36
+  orig: 27, 36
+  offset: 0, 0
+  index: -1
+moxing/da_qunbai_4
+  rotate: false
+  xy: 336, 58
+  size: 20, 26
+  orig: 20, 26
+  offset: 0, 0
+  index: -1
+moxing/da_qunbai_5
+  rotate: false
+  xy: 108, 88
+  size: 80, 48
+  orig: 80, 48
+  offset: 0, 0
+  index: -1
+moxing/da_shangshen
+  rotate: false
+  xy: 314, 275
+  size: 48, 63
+  orig: 48, 63
+  offset: 0, 0
+  index: -1
+moxing/da_tou
+  rotate: false
+  xy: 128, 188
+  size: 86, 82
+  orig: 86, 82
+  offset: 0, 0
+  index: -1
+moxing/da_tou_fa_1
+  rotate: false
+  xy: 250, 145
+  size: 64, 34
+  orig: 64, 34
+  offset: 0, 0
+  index: -1
+moxing/da_tou_fa_10
+  rotate: false
+  xy: 2, 8
+  size: 70, 185
+  orig: 70, 185
+  offset: 0, 0
+  index: -1
+moxing/da_tou_fa_11
+  rotate: false
+  xy: 2, 195
+  size: 124, 191
+  orig: 124, 191
+  offset: 0, 0
+  index: -1
+moxing/da_tou_fa_2
+  rotate: false
+  xy: 206, 2
+  size: 20, 32
+  orig: 20, 32
+  offset: 0, 0
+  index: -1
+moxing/da_tou_fa_3
+  rotate: false
+  xy: 222, 128
+  size: 26, 59
+  orig: 26, 59
+  offset: 0, 0
+  index: -1
+moxing/da_tou_fa_4
+  rotate: false
+  xy: 261, 77
+  size: 39, 20
+  orig: 39, 20
+  offset: 0, 0
+  index: -1
+moxing/da_tou_fa_5
+  rotate: false
+  xy: 190, 88
+  size: 19, 48
+  orig: 19, 48
+  offset: 0, 0
+  index: -1
+moxing/da_tou_fa_6
+  rotate: false
+  xy: 313, 115
+  size: 48, 27
+  orig: 48, 27
+  offset: 0, 0
+  index: -1
+moxing/da_tou_fa_7
+  rotate: false
+  xy: 332, 207
+  size: 25, 66
+  orig: 25, 66
+  offset: 0, 0
+  index: -1
+moxing/da_tou_fa_8
+  rotate: false
+  xy: 291, 272
+  size: 21, 58
+  orig: 21, 58
+  offset: 0, 0
+  index: -1
+moxing/da_tou_fa_9
+  rotate: false
+  xy: 74, 2
+  size: 24, 64
+  orig: 24, 64
+  offset: 0, 0
+  index: -1
+moxing/da_toushi_1
+  rotate: false
+  xy: 215, 56
+  size: 44, 40
+  orig: 44, 40
+  offset: 0, 0
+  index: -1
+moxing/da_toushi_2
+  rotate: false
+  xy: 100, 3
+  size: 45, 56
+  orig: 45, 56
+  offset: 0, 0
+  index: -1
+moxing/da_weiba_1
+  rotate: false
+  xy: 307, 35
+  size: 20, 21
+  orig: 20, 21
+  offset: 0, 0
+  index: -1
+moxing/da_weiba_2
+  rotate: false
+  xy: 74, 68
+  size: 32, 125
+  orig: 32, 125
+  offset: 0, 0
+  index: -1
+moxing/da_weiba_3
+  rotate: false
+  xy: 128, 272
+  size: 161, 58
+  orig: 161, 58
+  offset: 0, 0
+  index: -1
+moxing/da_wuqi_1
+  rotate: false
+  xy: 128, 332
+  size: 183, 54
+  orig: 183, 54
+  offset: 0, 0
+  index: -1
+moxing/da_wuqi_2
+  rotate: false
+  xy: 250, 123
+  size: 61, 20
+  orig: 61, 20
+  offset: 0, 0
+  index: -1
+moxing/da_xiong
+  rotate: false
+  xy: 147, 8
+  size: 37, 51
+  orig: 37, 51
+  offset: 0, 0
+  index: -1
+moxing/da_youjiao_1
+  rotate: false
+  xy: 362, 86
+  size: 24, 27
+  orig: 24, 27
+  offset: 0, 0
+  index: -1
+moxing/da_youjiao_2
+  rotate: false
+  xy: 248, 99
+  size: 56, 22
+  orig: 56, 22
+  offset: 0, 0
+  index: -1
+moxing/da_youjiao_3
+  rotate: false
+  xy: 332, 180
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+moxing/da_youjiao_4
+  rotate: false
+  xy: 306, 86
+  size: 54, 27
+  orig: 54, 27
+  offset: 0, 0
+  index: -1
+moxing/da_youshou_1
+  rotate: false
+  xy: 329, 32
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+moxing/da_youshou_2
+  rotate: false
+  xy: 302, 181
+  size: 21, 14
+  orig: 21, 14
+  offset: 0, 0
+  index: -1
+moxing/da_youshou_3
+  rotate: false
+  xy: 363, 125
+  size: 20, 24
+  orig: 20, 24
+  offset: 0, 0
+  index: -1
+moxing/da_youshou_5
+  rotate: false
+  xy: 202, 140
+  size: 18, 46
+  orig: 18, 46
+  offset: 0, 0
+  index: -1
+moxing/da_youshou_8
+  rotate: false
+  xy: 186, 7
+  size: 18, 52
+  orig: 18, 52
+  offset: 0, 0
+  index: -1
+moxing/da_zuojiao_1
+  rotate: false
+  xy: 257, 7
+  size: 27, 23
+  orig: 27, 23
+  offset: 0, 0
+  index: -1
+moxing/da_zuojiao_2
+  rotate: false
+  xy: 364, 282
+  size: 21, 56
+  orig: 21, 56
+  offset: 0, 0
+  index: -1
+moxing/da_zuojiao_3
+  rotate: false
+  xy: 359, 219
+  size: 27, 54
+  orig: 27, 54
+  offset: 0, 0
+  index: -1
+moxing/da_zuojiao_4
+  rotate: false
+  xy: 358, 58
+  size: 19, 26
+  orig: 19, 26
+  offset: 0, 0
+  index: -1
+moxing/da_zuoshou_1
+  rotate: false
+  xy: 313, 340
+  size: 71, 46
+  orig: 71, 46
+  offset: 0, 0
+  index: -1
+moxing/da_zuoshou_2
+  rotate: false
+  xy: 307, 58
+  size: 27, 26
+  orig: 27, 26
+  offset: 0, 0
+  index: -1
+moxing/da_zuoshou_3
+  rotate: false
+  xy: 260, 32
+  size: 40, 18
+  orig: 40, 18
+  offset: 0, 0
+  index: -1
+moxing/da_zuoshou_4
+  rotate: false
+  xy: 302, 197
+  size: 28, 73
+  orig: 28, 73
+  offset: 0, 0
+  index: -1
+moxing/da_zuoshou_5
+  rotate: false
+  xy: 211, 98
+  size: 35, 28
+  orig: 35, 28
+  offset: 0, 0
+  index: -1
+moxing/da_zuoshou_6
+  rotate: false
+  xy: 206, 36
+  size: 52, 18
+  orig: 52, 18
+  offset: 0, 0
+  index: -1
+moxing/touying
+  rotate: false
+  xy: 108, 138
+  size: 92, 48
+  orig: 92, 48
+  offset: 0, 0
+  index: -1

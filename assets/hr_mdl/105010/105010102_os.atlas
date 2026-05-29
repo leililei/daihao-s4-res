@@ -1,0 +1,27 @@
+
+105010102_os.png
+size: 269,496
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_bingc
+  rotate: false
+  xy: 2, 35
+  size: 141, 459
+  orig: 141, 459
+  offset: 0, 0
+  index: -1
+lihui/da_binge
+  rotate: false
+  xy: 145, 206
+  size: 122, 288
+  orig: 122, 288
+  offset: 0, 0
+  index: -1
+lihui/da_bingf
+  rotate: false
+  xy: 145, 2
+  size: 98, 202
+  orig: 98, 202
+  offset: 0, 0
+  index: -1

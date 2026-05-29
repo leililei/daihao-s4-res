@@ -1,0 +1,671 @@
+
+705060101_os.png
+size: 1009,945
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_mds_1
+  rotate: false
+  xy: 950, 380
+  size: 55, 71
+  orig: 55, 71
+  offset: 0, 0
+  index: -1
+lihui/da_mds_10
+  rotate: false
+  xy: 504, 1
+  size: 40, 21
+  orig: 40, 21
+  offset: 0, 0
+  index: -1
+lihui/da_mds_11
+  rotate: false
+  xy: 503, 24
+  size: 45, 20
+  orig: 45, 20
+  offset: 0, 0
+  index: -1
+lihui/da_mds_12
+  rotate: false
+  xy: 903, 149
+  size: 24, 20
+  orig: 24, 20
+  offset: 0, 0
+  index: -1
+lihui/da_mds_13
+  rotate: false
+  xy: 666, 55
+  size: 27, 13
+  orig: 27, 13
+  offset: 0, 0
+  index: -1
+lihui/da_mds_14
+  rotate: false
+  xy: 813, 10
+  size: 39, 32
+  orig: 39, 32
+  offset: 0, 0
+  index: -1
+lihui/da_mds_15
+  rotate: false
+  xy: 930, 80
+  size: 33, 24
+  orig: 33, 24
+  offset: 0, 0
+  index: -1
+lihui/da_mds_16
+  rotate: false
+  xy: 769, 259
+  size: 81, 95
+  orig: 81, 95
+  offset: 0, 0
+  index: -1
+lihui/da_mds_17
+  rotate: false
+  xy: 176, 0
+  size: 23, 27
+  orig: 23, 27
+  offset: 0, 0
+  index: -1
+lihui/da_mds_18
+  rotate: false
+  xy: 452, 122
+  size: 127, 87
+  orig: 127, 87
+  offset: 0, 0
+  index: -1
+lihui/da_mds_19
+  rotate: false
+  xy: 354, 97
+  size: 74, 33
+  orig: 74, 33
+  offset: 0, 0
+  index: -1
+lihui/da_mds_2
+  rotate: false
+  xy: 985, 299
+  size: 24, 18
+  orig: 24, 18
+  offset: 0, 0
+  index: -1
+lihui/da_mds_20
+  rotate: false
+  xy: 697, 365
+  size: 57, 119
+  orig: 57, 119
+  offset: 0, 0
+  index: -1
+lihui/da_mds_21
+  rotate: false
+  xy: 0, 29
+  size: 219, 59
+  orig: 219, 59
+  offset: 0, 0
+  index: -1
+lihui/da_mds_22
+  rotate: false
+  xy: 985, 319
+  size: 15, 40
+  orig: 15, 40
+  offset: 0, 0
+  index: -1
+lihui/da_mds_23
+  rotate: false
+  xy: 249, 5
+  size: 62, 21
+  orig: 62, 21
+  offset: 0, 0
+  index: -1
+lihui/da_mds_24
+  rotate: false
+  xy: 104, 6
+  size: 70, 21
+  orig: 70, 21
+  offset: 0, 0
+  index: -1
+lihui/da_mds_25
+  rotate: false
+  xy: 438, 21
+  size: 63, 23
+  orig: 63, 23
+  offset: 0, 0
+  index: -1
+lihui/da_mds_26
+  rotate: false
+  xy: 888, 39
+  size: 19, 57
+  orig: 19, 57
+  offset: 0, 0
+  index: -1
+lihui/da_mds_27
+  rotate: false
+  xy: 909, 43
+  size: 19, 53
+  orig: 19, 53
+  offset: 0, 0
+  index: -1
+lihui/da_mds_28
+  rotate: false
+  xy: 832, 98
+  size: 87, 47
+  orig: 87, 47
+  offset: 0, 0
+  index: -1
+lihui/da_mds_29
+  rotate: false
+  xy: 376, 2
+  size: 60, 33
+  orig: 60, 33
+  offset: 0, 0
+  index: -1
+lihui/da_mds_3
+  rotate: false
+  xy: 942, 270
+  size: 41, 84
+  orig: 41, 84
+  offset: 0, 0
+  index: -1
+lihui/da_mds_30
+  rotate: false
+  xy: 586, 254
+  size: 139, 92
+  orig: 139, 92
+  offset: 0, 0
+  index: -1
+lihui/da_mds_31
+  rotate: false
+  xy: 896, 877
+  size: 111, 68
+  orig: 111, 68
+  offset: 0, 0
+  index: -1
+lihui/da_mds_32
+  rotate: false
+  xy: 376, 37
+  size: 52, 58
+  orig: 52, 58
+  offset: 0, 0
+  index: -1
+lihui/da_mds_33
+  rotate: false
+  xy: 551, 40
+  size: 57, 25
+  orig: 57, 25
+  offset: 0, 0
+  index: -1
+lihui/da_mds_34
+  rotate: false
+  xy: 897, 833
+  size: 98, 42
+  orig: 98, 42
+  offset: 0, 0
+  index: -1
+lihui/da_mds_35
+  rotate: false
+  xy: 328, 5
+  size: 46, 90
+  orig: 46, 90
+  offset: 0, 0
+  index: -1
+lihui/da_mds_36
+  rotate: false
+  xy: 315, 470
+  size: 62, 135
+  orig: 62, 135
+  offset: 0, 0
+  index: -1
+lihui/da_mds_37
+  rotate: false
+  xy: 468, 313
+  size: 116, 150
+  orig: 116, 150
+  offset: 0, 0
+  index: -1
+lihui/da_mds_38
+  rotate: false
+  xy: 556, 67
+  size: 55, 48
+  orig: 55, 48
+  offset: 0, 0
+  index: -1
+lihui/da_mds_39
+  rotate: false
+  xy: 327, 98
+  size: 25, 58
+  orig: 25, 58
+  offset: 0, 0
+  index: -1
+lihui/da_mds_4
+  rotate: false
+  xy: 756, 388
+  size: 52, 97
+  orig: 52, 97
+  offset: 0, 0
+  index: -1
+lihui/da_mds_40
+  rotate: false
+  xy: 394, 700
+  size: 22, 59
+  orig: 22, 59
+  offset: 0, 0
+  index: -1
+lihui/da_mds_41
+  rotate: false
+  xy: 727, 254
+  size: 40, 109
+  orig: 40, 109
+  offset: 0, 0
+  index: -1
+lihui/da_mds_42
+  rotate: false
+  xy: 782, 16
+  size: 29, 93
+  orig: 29, 93
+  offset: 0, 0
+  index: -1
+lihui/da_mds_43
+  rotate: false
+  xy: 430, 281
+  size: 20, 48
+  orig: 20, 48
+  offset: 0, 0
+  index: -1
+lihui/da_mds_44
+  rotate: false
+  xy: 937, 216
+  size: 72, 51
+  orig: 72, 51
+  offset: 0, 0
+  index: -1
+lihui/da_mds_45
+  rotate: false
+  xy: 846, 792
+  size: 49, 73
+  orig: 49, 73
+  offset: 0, 0
+  index: -1
+lihui/da_mds_46
+  rotate: false
+  xy: 554, 465
+  size: 26, 57
+  orig: 26, 57
+  offset: 0, 0
+  index: -1
+lihui/da_mds_47
+  rotate: false
+  xy: 430, 68
+  size: 124, 52
+  orig: 124, 52
+  offset: 0, 0
+  index: -1
+lihui/da_mds_48
+  rotate: false
+  xy: 581, 117
+  size: 168, 55
+  orig: 168, 55
+  offset: 0, 0
+  index: -1
+lihui/da_mds_49a
+  rotate: false
+  xy: 819, 453
+  size: 180, 110
+  orig: 180, 110
+  offset: 0, 0
+  index: -1
+lihui/da_mds_5
+  rotate: false
+  xy: 743, 35
+  size: 37, 74
+  orig: 37, 74
+  offset: 0, 0
+  index: -1
+lihui/da_mds_50
+  rotate: false
+  xy: 921, 106
+  size: 76, 36
+  orig: 76, 36
+  offset: 0, 0
+  index: -1
+lihui/da_mds_51
+  rotate: false
+  xy: 419, 788
+  size: 425, 77
+  orig: 425, 77
+  offset: 0, 0
+  index: -1
+lihui/da_mds_52
+  rotate: false
+  xy: 0, 158
+  size: 362, 113
+  orig: 362, 113
+  offset: 0, 0
+  index: -1
+lihui/da_mds_53
+  rotate: false
+  xy: 0, 90
+  size: 325, 66
+  orig: 325, 66
+  offset: 0, 0
+  index: -1
+lihui/da_mds_54
+  rotate: false
+  xy: 597, 486
+  size: 103, 205
+  orig: 103, 205
+  offset: 0, 0
+  index: -1
+lihui/da_mds_55
+  rotate: false
+  xy: 201, 0
+  size: 46, 26
+  orig: 46, 26
+  offset: 0, 0
+  index: -1
+lihui/da_mds_56
+  rotate: false
+  xy: 438, 0
+  size: 64, 19
+  orig: 64, 19
+  offset: 0, 0
+  index: -1
+lihui/da_mds_57
+  rotate: false
+  xy: 430, 46
+  size: 70, 20
+  orig: 70, 20
+  offset: 0, 0
+  index: -1
+lihui/da_mds_58
+  rotate: false
+  xy: 502, 46
+  size: 47, 20
+  orig: 47, 20
+  offset: 0, 0
+  index: -1
+lihui/da_mds_59
+  rotate: false
+  xy: 394, 524
+  size: 201, 167
+  orig: 201, 167
+  offset: 0, 0
+  index: -1
+lihui/da_mds_6
+  rotate: false
+  xy: 317, 273
+  size: 111, 56
+  orig: 111, 56
+  offset: 0, 0
+  index: -1
+lihui/da_mds_60
+  rotate: false
+  xy: 972, 361
+  size: 26, 17
+  orig: 26, 17
+  offset: 0, 0
+  index: -1
+lihui/da_mds_61
+  rotate: false
+  xy: 965, 84
+  size: 23, 20
+  orig: 23, 20
+  offset: 0, 0
+  index: -1
+lihui/da_mds_62
+  rotate: false
+  xy: 813, 44
+  size: 37, 52
+  orig: 37, 52
+  offset: 0, 0
+  index: -1
+lihui/da_mds_63a
+  rotate: false
+  xy: 419, 693
+  size: 265, 93
+  orig: 265, 93
+  offset: 0, 0
+  index: -1
+lihui/da_mds_64
+  rotate: false
+  xy: 697, 348
+  size: 22, 15
+  orig: 22, 15
+  offset: 0, 0
+  index: -1
+lihui/da_mds_65
+  rotate: false
+  xy: 948, 356
+  size: 22, 22
+  orig: 22, 22
+  offset: 0, 0
+  index: -1
+lihui/da_mds_66
+  rotate: false
+  xy: 570, 12
+  size: 17, 26
+  orig: 17, 26
+  offset: 0, 0
+  index: -1
+lihui/da_mds_67
+  rotate: false
+  xy: 810, 356
+  size: 136, 38
+  orig: 136, 38
+  offset: 0, 0
+  index: -1
+lihui/da_mds_68
+  rotate: false
+  xy: 0, 437
+  size: 313, 168
+  orig: 313, 168
+  offset: 0, 0
+  index: -1
+lihui/da_mds_69
+  rotate: false
+  xy: 0, 607
+  size: 392, 152
+  orig: 392, 152
+  offset: 0, 0
+  index: -1
+lihui/da_mds_7
+  rotate: false
+  xy: 721, 71
+  size: 20, 44
+  orig: 20, 44
+  offset: 0, 0
+  index: -1
+lihui/da_mds_70
+  rotate: false
+  xy: 0, 273
+  size: 315, 162
+  orig: 315, 162
+  offset: 0, 0
+  index: -1
+lihui/da_mds_71
+  rotate: false
+  xy: 897, 801
+  size: 103, 30
+  orig: 103, 30
+  offset: 0, 0
+  index: -1
+lihui/da_mds_72
+  rotate: false
+  xy: 364, 132
+  size: 86, 139
+  orig: 86, 139
+  offset: 0, 0
+  index: -1
+lihui/da_mds_73
+  rotate: false
+  xy: 852, 269
+  size: 88, 85
+  orig: 88, 85
+  offset: 0, 0
+  index: -1
+lihui/da_mds_74
+  rotate: false
+  xy: 832, 147
+  size: 69, 110
+  orig: 69, 110
+  offset: 0, 0
+  index: -1
+lihui/da_mds_75
+  rotate: false
+  xy: 221, 28
+  size: 105, 60
+  orig: 105, 60
+  offset: 0, 0
+  index: -1
+lihui/da_mds_76
+  rotate: false
+  xy: 819, 565
+  size: 176, 221
+  orig: 176, 221
+  offset: 0, 0
+  index: -1
+lihui/da_mds_76a
+  rotate: false
+  xy: 317, 331
+  size: 149, 132
+  orig: 149, 132
+  offset: 0, 0
+  index: -1
+lihui/da_mds_77
+  rotate: false
+  xy: 581, 174
+  size: 168, 78
+  orig: 168, 78
+  offset: 0, 0
+  index: -1
+lihui/da_mds_78
+  rotate: false
+  xy: 666, 70
+  size: 53, 45
+  orig: 53, 45
+  offset: 0, 0
+  index: -1
+lihui/da_mds_79
+  rotate: false
+  xy: 810, 396
+  size: 138, 55
+  orig: 138, 55
+  offset: 0, 0
+  index: -1
+lihui/da_mds_8
+  rotate: false
+  xy: 985, 269
+  size: 18, 28
+  orig: 18, 28
+  offset: 0, 0
+  index: -1
+lihui/da_mds_80
+  rotate: false
+  xy: 751, 111
+  size: 79, 141
+  orig: 79, 141
+  offset: 0, 0
+  index: -1
+lihui/da_mds_81
+  rotate: false
+  xy: 756, 366
+  size: 52, 20
+  orig: 52, 20
+  offset: 0, 0
+  index: -1
+lihui/da_mds_82
+  rotate: false
+  xy: 903, 171
+  size: 32, 96
+  orig: 32, 96
+  offset: 0, 0
+  index: -1
+lihui/da_mds_83
+  rotate: false
+  xy: 702, 487
+  size: 115, 299
+  orig: 115, 299
+  offset: 0, 0
+  index: -1
+lihui/da_mds_84
+  rotate: false
+  xy: 586, 348
+  size: 109, 136
+  orig: 109, 136
+  offset: 0, 0
+  index: -1
+lihui/da_mds_85
+  rotate: false
+  xy: 0, 5
+  size: 102, 22
+  orig: 102, 22
+  offset: 0, 0
+  index: -1
+lihui/da_mds_86
+  rotate: false
+  xy: 419, 867
+  size: 475, 78
+  orig: 475, 78
+  offset: 0, 0
+  index: -1
+lihui/da_mds_87
+  rotate: false
+  xy: 550, 21
+  size: 18, 17
+  orig: 18, 17
+  offset: 0, 0
+  index: -1
+lihui/da_mds_88
+  rotate: false
+  xy: 930, 54
+  size: 29, 24
+  orig: 29, 24
+  offset: 0, 0
+  index: -1
+lihui/da_mds_89
+  rotate: false
+  xy: 379, 465
+  size: 173, 57
+  orig: 173, 57
+  offset: 0, 0
+  index: -1
+lihui/da_mds_9
+  rotate: false
+  xy: 686, 767
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+lihui/da_mds_90
+  rotate: false
+  xy: 0, 761
+  size: 417, 184
+  orig: 417, 184
+  offset: 0, 0
+  index: -1
+lihui/da_mds_91
+  rotate: false
+  xy: 852, 57
+  size: 34, 39
+  orig: 34, 39
+  offset: 0, 0
+  index: -1
+lihui/da_mds_92
+  rotate: false
+  xy: 613, 55
+  size: 51, 60
+  orig: 51, 60
+  offset: 0, 0
+  index: -1
+lihui/da_mds_93
+  rotate: false
+  xy: 937, 144
+  size: 60, 70
+  orig: 60, 70
+  offset: 0, 0
+  index: -1
+lihui/da_mds_94
+  rotate: false
+  xy: 452, 211
+  size: 126, 100
+  orig: 126, 100
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,83 @@
+
+402.png
+size: 850,643
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+piaodai_aa
+  rotate: false
+  xy: 412, 359
+  size: 190, 282
+  orig: 190, 282
+  offset: 0, 0
+  index: -1
+piaodai_ab
+  rotate: false
+  xy: 750, 151
+  size: 98, 104
+  orig: 98, 104
+  offset: 0, 0
+  index: -1
+piaodai_b
+  rotate: false
+  xy: 630, 257
+  size: 210, 150
+  orig: 210, 150
+  offset: 0, 0
+  index: -1
+zhuti_a
+  rotate: false
+  xy: 2, 267
+  size: 408, 374
+  orig: 408, 374
+  offset: 0, 0
+  index: -1
+zhuti_guang_00001
+  rotate: false
+  xy: 406, 57
+  size: 169, 27
+  orig: 169, 27
+  offset: 0, 0
+  index: -1
+zhuti_guang_00003
+  rotate: false
+  xy: 412, 261
+  size: 214, 96
+  orig: 214, 96
+  offset: 0, 0
+  index: -1
+zhuti_guang_00005
+  rotate: false
+  xy: 406, 86
+  size: 222, 173
+  orig: 222, 173
+  offset: 0, 0
+  index: -1
+zhuti_guang_00007
+  rotate: false
+  xy: 604, 409
+  size: 232, 232
+  orig: 232, 232
+  offset: 0, 0
+  index: -1
+zhuti_guang_00009
+  rotate: false
+  xy: 2, 2
+  size: 244, 263
+  orig: 244, 263
+  offset: 0, 0
+  index: -1
+zhuti_guang_00011
+  rotate: false
+  xy: 248, 3
+  size: 156, 262
+  orig: 156, 262
+  offset: 0, 0
+  index: -1
+zhuti_guang_00013
+  rotate: false
+  xy: 630, 72
+  size: 118, 183
+  orig: 118, 183
+  offset: 0, 0
+  index: -1

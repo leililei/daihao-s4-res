@@ -1,0 +1,139 @@
+
+205020102_os.png
+size: 993,697
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihui/da_122
+  rotate: false
+  xy: 2, 85
+  size: 198, 610
+  orig: 198, 610
+  offset: 0, 0
+  index: -1
+lihui/da_bg_1
+  rotate: false
+  xy: 683, 171
+  size: 222, 145
+  orig: 222, 145
+  offset: 0, 0
+  index: -1
+lihui/da_bg_10
+  rotate: false
+  xy: 548, 37
+  size: 172, 41
+  orig: 172, 41
+  offset: 0, 0
+  index: -1
+lihui/da_bg_11
+  rotate: false
+  xy: 409, 2
+  size: 137, 253
+  orig: 137, 253
+  offset: 0, 0
+  index: -1
+lihui/da_bg_12
+  rotate: false
+  xy: 871, 544
+  size: 115, 151
+  orig: 115, 151
+  offset: 0, 0
+  index: -1
+lihui/da_bg_13
+  rotate: false
+  xy: 933, 362
+  size: 58, 180
+  orig: 58, 180
+  offset: 0, 0
+  index: -1
+lihui/da_bg_14
+  rotate: false
+  xy: 202, 257
+  size: 272, 438
+  orig: 272, 438
+  offset: 0, 0
+  index: -1
+lihui/da_bg_15
+  rotate: false
+  xy: 871, 353
+  size: 60, 189
+  orig: 60, 189
+  offset: 0, 0
+  index: -1
+lihui/da_bg_16
+  rotate: false
+  xy: 906, 51
+  size: 75, 109
+  orig: 75, 109
+  offset: 0, 0
+  index: -1
+lihui/da_bg_17
+  rotate: false
+  xy: 202, 37
+  size: 205, 218
+  orig: 205, 218
+  offset: 0, 0
+  index: -1
+lihui/da_bg_18
+  rotate: false
+  xy: 548, 80
+  size: 133, 182
+  orig: 133, 182
+  offset: 0, 0
+  index: -1
+lihui/da_bg_2
+  rotate: false
+  xy: 951, 254
+  size: 20, 45
+  orig: 20, 45
+  offset: 0, 0
+  index: -1
+lihui/da_bg_3
+  rotate: false
+  xy: 835, 91
+  size: 69, 78
+  orig: 69, 78
+  offset: 0, 0
+  index: -1
+lihui/da_bg_4
+  rotate: false
+  xy: 683, 84
+  size: 150, 85
+  orig: 150, 85
+  offset: 0, 0
+  index: -1
+lihui/da_bg_5
+  rotate: false
+  xy: 682, 318
+  size: 187, 377
+  orig: 187, 377
+  offset: 0, 0
+  index: -1
+lihui/da_bg_6
+  rotate: false
+  xy: 2, 12
+  size: 181, 71
+  orig: 181, 71
+  offset: 0, 0
+  index: -1
+lihui/da_bg_7
+  rotate: false
+  xy: 951, 301
+  size: 31, 59
+  orig: 31, 59
+  offset: 0, 0
+  index: -1
+lihui/da_bg_8
+  rotate: false
+  xy: 907, 162
+  size: 42, 189
+  orig: 42, 189
+  offset: 0, 0
+  index: -1
+lihui/da_bg_9
+  rotate: false
+  xy: 476, 264
+  size: 204, 431
+  orig: 204, 431
+  offset: 0, 0
+  index: -1

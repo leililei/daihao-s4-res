@@ -1,0 +1,41 @@
+
+405010102_os.png
+size: 774,375
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+da_lb_065
+  rotate: false
+  xy: 681, 26
+  size: 93, 91
+  orig: 93, 91
+  offset: 0, 0
+  index: -1
+da_lb_066
+  rotate: false
+  xy: 423, 26
+  size: 256, 91
+  orig: 256, 91
+  offset: 0, 0
+  index: -1
+da_lb_067
+  rotate: false
+  xy: 423, 119
+  size: 174, 256
+  orig: 174, 256
+  offset: 0, 0
+  index: -1
+da_lb_068
+  rotate: false
+  xy: 599, 119
+  size: 141, 256
+  orig: 141, 256
+  offset: 0, 0
+  index: -1
+da_lb_069
+  rotate: false
+  xy: 0, 0
+  size: 421, 375
+  orig: 421, 375
+  offset: 0, 0
+  index: -1
